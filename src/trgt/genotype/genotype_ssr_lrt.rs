@@ -97,7 +97,7 @@ fn haploid(
     let min_len = unique_cns.iter().min().unwrap() * motif_len;
     let max_len = unique_cns.iter().max().unwrap() * motif_len;
     let gt = Gt::from(TrSize::new(best_cn * motif_len, (min_len, max_len)));
-    let alleles = consensus_alleles(ploidy, seqs, &[best_cn]);
+    let alleles = consensus_alleles(ploidy, seqs, &[best_cn * motif_len]);
     (gt, alleles)
 }
 
@@ -199,7 +199,11 @@ fn diploid(
         ])
     };
 
-    let alleles = consensus_alleles(Ploidy::Two, seqs, &[short_cn, long_cn]);
+    let alleles = consensus_alleles(
+        Ploidy::Two,
+        seqs,
+        &[short_cn * motif_len, long_cn * motif_len],
+    );
 
     // Per-read classification by posterior responsibility. Reads from the
     // major allele (weight 1-w) vs the minor allele (weight w); indices are
@@ -388,11 +392,14 @@ mod tests {
             .collect();
         let seqs = seqs_of(&cns, &motif);
         let refs: Vec<&[u8]> = seqs.iter().map(|s| s.as_slice()).collect();
-        let (gt, _, cls, status) = genotype(Ploidy::Two, &refs, &motif, &clean_model());
+        let (gt, alleles, cls, status) = genotype(Ploidy::Two, &refs, &motif, &clean_model());
 
         assert_eq!(status, SsrLrtStatus::Normal);
         assert_eq!(gt[0].size, 30);
         assert_eq!(gt[1].size, 60);
+        // Consensus alleles must follow the reported sizes (bp, not copies).
+        assert_eq!(alleles[0].len(), 30);
+        assert_eq!(alleles[1].len(), 60);
         assert_eq!(cls.len(), cns.len());
         // Sorted by size: cn=10 reads -> 0, cn=20 reads -> 1.
         for (cls, &cn) in cls.iter().zip(cns.iter()) {
