@@ -4,14 +4,19 @@ use crate::hmm::{
     replace_invalid_bases, Annotation,
 };
 use crate::trgt::{
-    genotype::{find_tr_spans, genotype_cluster, genotype_flank, genotype_size, Gt},
+    genotype::{
+        find_tr_spans, genotype_cluster, genotype_flank, genotype_size, genotype_ssr,
+        genotype_ssr_lrt, Gt,
+    },
     locus::Locus,
     reads::{AlleleAssign, LocusRead, SpanningRead},
 };
+use crate::trgt::genotype::ssr_error_model::SsrErrorModel;
 use crate::utils::{Genotyper, Ploidy, Result};
 use itertools::Itertools;
 use rand::{seq::SliceRandom, SeedableRng};
 use std::collections::BTreeMap;
+use std::sync::Arc;
 use std::vec;
 
 pub struct Params {
@@ -20,6 +25,8 @@ pub struct Params {
     pub search_flank_len: usize,
     pub max_depth: usize,
     pub skip_phase_annotation: bool,
+    /// Error model used by the ssr genotyper.
+    pub ssr_error_model: Arc<SsrErrorModel>,
 }
 
 pub fn analyze(mut locus: Locus, params: &Params) -> (Locus, Result<LocusResult>) {
@@ -55,6 +62,15 @@ pub fn analyze(mut locus: Locus, params: &Params) -> (Locus, Result<LocusResult>
         return (locus, Ok(LocusResult::empty()));
     }
 
+    // For the ssr genotyper: anchor the SSR region with a strict string scan
+    // and drop impure reads. Falls back to the size genotyper (unfiltered
+    // reads) when the locus is not a pure SSR or too few clean reads remain.
+    let ssr_motif = if locus.genotyper == Genotyper::Ssr {
+        filter_pure_ssr_reads(&locus, &mut spanning_reads)
+    } else {
+        None
+    };
+
     // Sort and (possibly) downsample
     spanning_reads.sort_by(|a, b| {
         a.tr_len()
@@ -74,14 +90,49 @@ pub fn analyze(mut locus: Locus, params: &Params) -> (Locus, Result<LocusResult>
     deterministic_shuffle(&mut spanning_reads, &locus.id);
     normalize_by_phase_set(&mut spanning_reads);
 
-    let trs: Vec<&[u8]> = spanning_reads.iter().map(|sr| sr.tr_slice()).collect();
-    let (mut gt, mut allele_seqs, mut classification) = match locus.genotyper {
-        Genotyper::Size => genotype_size::genotype(locus.ploidy, &trs),
-        Genotyper::Cluster => genotype_cluster::genotype(locus.ploidy, &trs),
+    // ssr-lrt runs its own layered pipeline (Layer A flank evidence first,
+    // then SSR purity filtering + the LRT length model) which re-filters the
+    // reads in place; it must therefore run before the shared `trs` borrow.
+    let ssr_lrt_result = if locus.genotyper == Genotyper::SsrLrt {
+        Some(ssr_lrt_genotype(&locus, &mut spanning_reads, params))
+    } else {
+        None
     };
 
-    // Attempt flank re-genotyping only if alleles have similar length
-    if gt.len() == 2 && gt[0].size.abs_diff(gt[1].size) <= 10 {
+    let trs: Vec<&[u8]> = spanning_reads.iter().map(|sr| sr.tr_slice()).collect();
+    let (mut gt, mut allele_seqs, mut classification, lrt_filter) = match ssr_lrt_result {
+        Some(result) => result,
+        None => match locus.genotyper {
+            Genotyper::Size => {
+                let (gt, alleles, cls) = genotype_size::genotype(locus.ploidy, &trs);
+                (gt, alleles, cls, None)
+            }
+            Genotyper::Cluster => {
+                let (gt, alleles, cls) = genotype_cluster::genotype(locus.ploidy, &trs);
+                (gt, alleles, cls, None)
+            }
+            Genotyper::Ssr => match &ssr_motif {
+                Some(motif) => {
+                    let (gt, alleles, cls) =
+                        genotype_ssr::genotype(locus.ploidy, &trs, motif, &params.ssr_error_model);
+                    (gt, alleles, cls, None)
+                }
+                None => {
+                    let (gt, alleles, cls) = genotype_size::genotype(locus.ploidy, &trs);
+                    (gt, alleles, cls, None)
+                }
+            },
+            Genotyper::SsrLrt => unreachable!("handled by ssr_lrt_genotype above"),
+        },
+    };
+
+    // Attempt flank re-genotyping only if alleles have similar length.
+    // Skipped for ssr-lrt: Layer A already ran (with stricter hit thresholds)
+    // and a REVIEW filter must not be silently upgraded by the same evidence.
+    if locus.genotyper != Genotyper::SsrLrt
+        && gt.len() == 2
+        && gt[0].size.abs_diff(gt[1].size) <= 10
+    {
         let read_refs: Vec<&LocusRead> = spanning_reads.iter().map(|sr| &sr.read).collect();
         let snp_result = genotype_flank::genotype(&read_refs, &trs, &locus.region);
         if let Some((snp_gt, snp_alleles, snp_assignment)) = snp_result {
@@ -128,7 +179,7 @@ pub fn analyze(mut locus: Locus, params: &Params) -> (Locus, Result<LocusResult>
     }
 
     // Put reference allele first
-    if genotype.len() != 1 && genotype[0].seq != locus.tr && genotype[1].seq == locus.tr {
+    if genotype.len() == 2 && genotype[0].seq != locus.tr && genotype[1].seq == locus.tr {
         genotype.swap(0, 1);
         for sr in &mut spanning_reads {
             sr.assign = match sr.assign {
@@ -151,8 +202,101 @@ pub fn analyze(mut locus: Locus, params: &Params) -> (Locus, Result<LocusResult>
             genotype,
             spanning_reads,
             phase_result,
+            filter: lrt_filter,
         }),
     )
+}
+
+/// ssr-lrt genotyping: Layer A (flank dual-template evidence) first, then —
+/// on a miss — Layer B (likelihood-ratio test) on the purity-filtered reads.
+///
+/// Layer A runs on all spanning reads (it does not depend on SSR purity
+/// filtering); only when it fails to produce a call are the reads filtered
+/// for purity and handed to the length model. Falls back to the size
+/// genotyper when the locus is not a pure SSR.
+fn ssr_lrt_genotype(
+    locus: &Locus,
+    spanning_reads: &mut Vec<SpanningRead>,
+    params: &Params,
+) -> (Gt, Vec<Vec<u8>>, Vec<i32>, Option<&'static str>) {
+    if locus.ploidy == Ploidy::Two {
+        let read_refs: Vec<&LocusRead> = spanning_reads.iter().map(|sr| &sr.read).collect();
+        let trs: Vec<&[u8]> = spanning_reads.iter().map(|sr| sr.tr_slice()).collect();
+        if let Some((gt, alleles, cls)) = genotype_flank::layer_a(&read_refs, &trs, &locus.region) {
+            return (gt, alleles, cls, None);
+        }
+    }
+
+    let ssr_motif = filter_pure_ssr_reads(locus, spanning_reads);
+    let trs: Vec<&[u8]> = spanning_reads.iter().map(|sr| sr.tr_slice()).collect();
+    match &ssr_motif {
+        Some(motif) => {
+            let (gt, alleles, cls, status) =
+                genotype_ssr_lrt::genotype(locus.ploidy, &trs, motif, &params.ssr_error_model);
+            let filter = match status {
+                genotype_ssr_lrt::SsrLrtStatus::Review => Some("REVIEW"),
+                _ => None,
+            };
+            (gt, alleles, cls, filter)
+        }
+        None => {
+            let (gt, alleles, cls) = genotype_size::genotype(locus.ploidy, &trs);
+            (gt, alleles, cls, None)
+        }
+    }
+}
+
+/// Strict SSR purity filtering for the ssr genotyper.
+///
+/// Anchors each read's TR segment against the single locus motif with a
+/// string scan and keeps only perfectly pure reads. Returns `Some(motif)`
+/// when the caller should run `genotype_ssr` on the (possibly filtered)
+/// reads, or `None` when it should fall back to the size genotyper.
+fn filter_pure_ssr_reads(locus: &Locus, spanning_reads: &mut Vec<SpanningRead>) -> Option<Vec<u8>> {
+    if locus.motifs.len() != 1 {
+        log::warn!(
+            "{}: ssr genotyper requires a pure SSR locus (single motif), {} motifs found; \
+             falling back to the size genotyper",
+            locus.id,
+            locus.motifs.len()
+        );
+        return None;
+    }
+
+    let motif = replace_invalid_bases(&locus.motifs[0], b"ATCG");
+    let n = spanning_reads.len();
+    let keep: Vec<bool> = spanning_reads
+        .iter()
+        .map(|sr| genotype_ssr::is_pure_ssr(sr.tr_slice(), &motif).is_some())
+        .collect();
+    let num_kept = keep.iter().filter(|k| **k).count();
+
+    if num_kept < genotype_ssr::MIN_CLEAN_READS {
+        log::warn!(
+            "{}: Only {} pure SSR reads after strict filtering (of {}); \
+             falling back to the size genotyper",
+            locus.id,
+            num_kept,
+            n
+        );
+        return None;
+    }
+
+    if num_kept < n {
+        log::warn!(
+            "{}: Filtered out {} impure reads (strict SSR purity)",
+            locus.id,
+            n - num_kept
+        );
+        let mut i = 0;
+        spanning_reads.retain(|_| {
+            let k = keep[i];
+            i += 1;
+            k
+        });
+    }
+
+    Some(motif)
 }
 
 fn get_spanning_reads(locus: &mut Locus, params: &Params) -> Vec<SpanningRead> {
@@ -231,6 +375,10 @@ enum Assignment {
 fn assign_read(gt: &Gt, tr_len: usize) -> Assignment {
     if gt.len() == 1 {
         return Assignment::First;
+    }
+    if gt.is_empty() {
+        // No genotype (e.g. ssr-lrt no-signal): nothing to assign to.
+        return Assignment::None;
     }
 
     let hap1_len = gt[0].size;
@@ -652,5 +800,60 @@ mod tests {
         let pr = phase_by_hp_ps(&reads).expect("phase result should be produced");
         assert_eq!(pr.phased_gt_digits, (0, 1));
         assert_eq!(pr.ps, Some(10));
+    }
+
+    // ---------- ssr-lrt dispatch ----------
+
+    fn ssr_lrt_params() -> Params {
+        Params {
+            min_flank_id_frac: 0.9,
+            min_read_qual: 0.0,
+            search_flank_len: 5,
+            max_depth: 10_000,
+            skip_phase_annotation: true,
+            ssr_error_model: std::sync::Arc::new(SsrErrorModel::default()),
+        }
+    }
+
+    fn ssr_lrt_reads(count: usize) -> Vec<SpanningRead> {
+        (0..count)
+            .map(|i| {
+                let mut sr = build_read(i, None, None);
+                sr.read.bases = vec![b'T'; 10];
+                sr.read.quals = vec![30; 10];
+                sr.span = (0, 10);
+                sr
+            })
+            .collect()
+    }
+
+    #[test]
+    fn ssr_lrt_dispatch_homozygous() {
+        let locus = Locus::test_base();
+        let mut reads = ssr_lrt_reads(40);
+        let params = ssr_lrt_params();
+
+        let (gt, alleles, cls, filter) = ssr_lrt_genotype(&locus, &mut reads, &params);
+
+        assert_eq!(gt.len(), 2);
+        assert_eq!(gt[0].size, 10);
+        assert_eq!(gt[1].size, 10);
+        assert_eq!(alleles.len(), 2);
+        assert_eq!(cls, vec![0; 40]);
+        assert_eq!(filter, None);
+    }
+
+    #[test]
+    fn ssr_lrt_dispatch_no_signal_yields_empty_result() {
+        let locus = Locus::test_base();
+        let mut reads = ssr_lrt_reads(5);
+        let params = ssr_lrt_params();
+
+        let (gt, alleles, cls, filter) = ssr_lrt_genotype(&locus, &mut reads, &params);
+
+        assert_eq!(gt.len(), 0);
+        assert!(alleles.is_empty());
+        assert!(cls.is_empty());
+        assert_eq!(filter, None);
     }
 }

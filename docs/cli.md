@@ -44,7 +44,8 @@ Options:
 Advanced:
 
 - `--sample-name <SAMPLE_NAME>` Sample name. If not provided, the sample name is extracted from the input BAM or file stem
-- `--genotyper <GENOTYPER>` Genotyping algorithm (size or cluster) [default: size; targeted preset default: cluster]
+- `--genotyper <GENOTYPER>` Genotyping algorithm (size, cluster, ssr or ssr-lrt) [default: size; targeted preset default: cluster]
+- `--ssr-error-model <FILE>` Error model file for the `ssr` and `ssr-lrt` genotypers (see below)
 - `--flank-len <FLANK_LEN>` Minimum length of the flanking sequence [default: 250]
 - `--output-flank-len <FLANK_LEN>` Length of flanking sequence to report on output [default: 50]
 - `--disable-bam-output` Disable BAM output
@@ -62,6 +63,59 @@ Preset-dependent defaults:
     - `--min-flank-id-frac`: default becomes `0.8` (was `0.7`)
     - `--min-read-quality`: default becomes `-1.0` (was `0.98`)
 - `--fail-reads` also changes `--min-read-quality` to `-1.0` unless `--min-read-quality` is specified explicitly.
+
+### The `ssr` genotyper
+
+`--genotyper ssr` enables a maximum-likelihood genotyping mode designed for
+pure SSR loci (repeat catalogs with a single motif).
+
+Processing pipeline:
+
+1. Each spanning read's repeat region is anchored by a strict string scan
+   against the locus motif: a read is kept only if its repeat segment is a
+   *perfect* periodic repetition of the motif (any rotation phase allowed,
+   no mismatches or indels). Impure reads are discarded and reported with a
+   warning.
+2. The kept reads' exact copy numbers (repeat length / motif length) are
+   combined with a sequencing error model P(observed copyNumber |
+   true repeat unit x copyNumber) to predict the most likely allele(s):
+   single-allele ML for haploid loci and joint two-allele ML with an
+   optimized allele balance for diploid loci.
+3. Loci with more than one motif, or with too few pure reads, fall back to
+   the size genotyper with a warning.
+
+The error model is provided with `--ssr-error-model FILE`, a tab-separated
+aggregated CSV with the header
+`motif, ref, true_base, true_cnt, called, tag, num, ratio_within_motif_tag, ratio_within_motif, ratio`.
+Only rows with `tag == "pure"` are used; each `(true_base, true_cnt)` group
+defines the distribution of called copy numbers for that true repeat unit
+and copy number, using the `ratio_within_motif_tag` column. Copy numbers or
+repeat units missing from the file fall back to a built-in default model
+(sharp peak at zero offset with geometrically decaying tails).
+
+### The `ssr-lrt` genotyper
+
+`--genotyper ssr-lrt` genotypes pure SSR loci with a layered, evidence-based
+decision procedure. It uses the same `--ssr-error-model` as the `ssr` genotyper.
+
+1. **Layer A (flank dual-template evidence)** runs first on all spanning
+   reads. When a flank (primer-region) SNV shows a minor base fraction
+   ≥ 25% over at least 40 covering reads with at least 12 minor-base reads,
+   two DNA templates are provably present: the locus is called heterozygous
+   directly and the length model is skipped. This resolves heterozygotes
+   whose alleles have identical length (the length model cannot see them).
+2. **Layer B (likelihood-ratio test)** runs when Layer A misses. Reads are
+   purity-filtered as in the `ssr` genotyper, and two nested models are
+   compared under the error kernel: a single-allele model and a two-allele
+   mixture with minor-allele fraction `w ∈ [0, 0.5]`. `w` is fitted by
+   golden-section search (the mixture log-likelihood is concave in `w`) and
+   its 95% profile-likelihood confidence interval is reported.
+   - homozygous: `LR < 30`, or the `w` CI upper bound `< 0.04`
+   - heterozygous: `LR ≥ 120` and the `w` CI lower bound `> 0.32`
+   - otherwise the record is flagged with the `REVIEW` VCF FILTER
+   - fewer than 30 pure reads yields a missing genotype (`.`)
+3. Haploid loci skip Layer A and use single-allele ML. Loci with more than
+   one motif, or with too few pure reads, fall back to the size genotyper.
 
 ## Plot command-line
 

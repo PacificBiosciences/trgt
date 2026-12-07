@@ -1073,6 +1073,17 @@ impl VcfProcessor {
         dummy.set_pos(template_record.pos());
         dummy.set_qual(MISSING_FLOAT);
 
+        // Propagate the ssr-lrt review flag: mark the merged record when any
+        // input sample record carries the REVIEW filter.
+        if sample_records.iter().any(|rec| {
+            rec.as_ref()
+                .is_some_and(|r| r.has_filter(b"REVIEW" as &[u8]))
+        }) {
+            dummy
+                .push_filter(b"REVIEW" as &[u8])
+                .map_err(|e| format!("Failed to set REVIEW filter: {}", e))?;
+        }
+
         // Temporarily move the descriptors out so we can iterate without cloning
         let info_descriptors = mem::take(&mut self.active_info_fields);
         let set_info_result = (|| -> Result<()> {

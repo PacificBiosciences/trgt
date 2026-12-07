@@ -23,12 +23,13 @@ use rust_htslib::htslib;
 
 const MISSING_FLOAT: f32 = f32::from_bits(0x7F80_0001);
 
-/// Header lines defining the INFO and FORMAT fields for the VCF file.
-const VCF_LINES: [&str; 13] = [
+/// Header lines defining the INFO, FORMAT and FILTER fields for the VCF file.
+const VCF_LINES: [&str; 14] = [
     r#"##INFO=<ID=TRID,Number=1,Type=String,Description="Tandem repeat ID">"#,
     r#"##INFO=<ID=END,Number=1,Type=Integer,Description="End position of the variant described in this record">"#,
     r#"##INFO=<ID=MOTIFS,Number=.,Type=String,Description="Motifs that the tandem repeat is composed of">"#,
     r#"##INFO=<ID=STRUC,Number=1,Type=String,Description="Structure of the region">"#,
+    r#"##FILTER=<ID=REVIEW,Description="LRT evidence inconclusive: between homozygous and heterozygous thresholds">"#,
     r#"##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">"#,
     r#"##FORMAT=<ID=AL,Number=.,Type=Integer,Description="Length of each allele">"#,
     r#"##FORMAT=<ID=ALLR,Number=.,Type=String,Description="Length range per allele">"#,
@@ -123,6 +124,9 @@ impl VcfWriter {
             VcfWriter::add_missing_allele_info(locus, &mut self.record);
         } else {
             VcfWriter::add_allele_info(locus, results, &mut self.record);
+        }
+        if let Some(filter) = results.filter {
+            self.record.push_filter(filter.as_bytes()).unwrap();
         }
         self.writer.write(&self.record).unwrap();
     }
@@ -452,6 +456,7 @@ mod tests {
                 phased_gt_digits: (0, 1),
                 ps: Some(10),
             }),
+            filter: None,
         };
 
         let mut record = empty_record();
@@ -480,6 +485,7 @@ mod tests {
                 phased_gt_digits: (0, 1),
                 ps: Some(7),
             }),
+            filter: None,
         };
 
         let mut record = empty_record();
@@ -492,6 +498,36 @@ mod tests {
         let gt = record.genotypes().unwrap();
         assert_eq!("1/1", format!("{}", gt.get(0)));
         assert!(record.format(b"PS").integer().is_err());
+    }
+
+    #[test]
+    fn test_review_filter_is_written() {
+        let tmp = NamedTempFile::new().unwrap();
+        let mut bam_header = bam::Header::new();
+        let mut sq = HeaderRecord::new(b"SQ");
+        sq.push_tag(b"SN", "chr1");
+        sq.push_tag(b"LN", 10);
+        bam_header.push_record(&sq);
+
+        let mut writer =
+            VcfWriter::new(tmp.path().to_str().unwrap(), "sample", &bam_header, None).unwrap();
+
+        let locus = Locus::test_base();
+        let mut genotype = Genotype::new();
+        genotype.push(Allele::test_base(&locus.tr));
+        genotype.push(Allele::test_base(b"TT"));
+        let results = LocusResult {
+            genotype,
+            spanning_reads: Vec::new(),
+            phase_result: None,
+            filter: Some("REVIEW"),
+        };
+        writer.write(&locus, &results);
+        drop(writer);
+
+        let mut reader = Reader::from_path(tmp.path()).unwrap();
+        let first = reader.records().next().unwrap().unwrap();
+        assert!(first.has_filter(b"REVIEW" as &[u8]));
     }
 
     #[test]
@@ -517,6 +553,7 @@ mod tests {
                 phased_gt_digits: (0, 1),
                 ps: Some(5),
             }),
+            filter: None,
         };
 
         let first_ptr = writer.record_ptr();
@@ -534,6 +571,7 @@ mod tests {
             genotype: second_genotype,
             spanning_reads: Vec::new(),
             phase_result: None,
+            filter: None,
         };
 
         writer.write(&second_locus, &unphased);

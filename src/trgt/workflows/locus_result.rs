@@ -32,6 +32,8 @@ pub struct LocusResult {
     pub genotype: Genotype,
     pub spanning_reads: Vec<SpanningRead>,
     pub phase_result: Option<PhaseResult>,
+    /// Optional VCF FILTER for this record (e.g. "REVIEW" from ssr-lrt).
+    pub filter: Option<&'static str>,
 }
 
 impl LocusResult {
@@ -40,6 +42,7 @@ impl LocusResult {
             genotype: Genotype::new(),
             spanning_reads: Vec::new(),
             phase_result: None,
+            filter: None,
         }
     }
 }

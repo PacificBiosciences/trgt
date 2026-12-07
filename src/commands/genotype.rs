@@ -1,5 +1,6 @@
 use crate::cli::GenotypeArgs;
 use crate::trgt::{
+    genotype::ssr_error_model::SsrErrorModel,
     genotype_reader::{BamRead, BamSourceReader, MultiBamReader, SingleBamReader},
     locus::{stream_locus_groups_into_channel, Locus},
     locus_group::{extract_reads_for_group, LocusGroup},
@@ -100,12 +101,25 @@ pub fn trgt(args: GenotypeArgs) -> Result<()> {
         None
     };
 
+    let ssr_error_model = Arc::new(match &args.ssr_error_model {
+        Some(path) => {
+            let file = std::fs::File::open(path).map_err(|e| {
+                format!("Failed to open ssr error model file '{}': {}", path, e)
+            })?;
+            SsrErrorModel::from_csv(std::io::BufReader::new(file)).map_err(|e| {
+                format!("Failed to parse ssr error model file '{}': {}", path, e)
+            })?
+        }
+        None => SsrErrorModel::default(),
+    });
+
     let workflow_params = Arc::new(workflows::Params {
         search_flank_len: args.flank_len,
         min_read_qual: args.min_hifi_read_qual,
         max_depth: args.max_depth,
         min_flank_id_frac: args.min_flank_id_frac,
         skip_phase_annotation: args.skip_phase_annotation,
+        ssr_error_model,
     });
 
     let num_fetcher_threads = args

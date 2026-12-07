@@ -3,6 +3,13 @@
 
 Any changes to TRGT are noted below:
 
+## [Unreleased]
+
+- Added the `ssr-lrt` genotyper (`--genotyper ssr-lrt`) for pure SSR loci. It layers two evidence sources:
+  - **Layer A**: flank (primer-region) dual-template evidence — when a flank SNV shows a minor base fraction ≥ 25% over ≥ 40 reads (≥ 12 minor reads), the locus is called heterozygous directly, resolving same-length heterozygotes that the length model cannot see.
+  - **Layer B**: a likelihood-ratio test between a single-allele model and a two-allele mixture over the per-read sequencing error kernel (`--ssr-error-model`, PCR-free calibrated). Calls homozygous (LR < 30 or minor-fraction CI upper bound < 0.04), heterozygous (LR ≥ 120 and CI lower bound > 0.32), or marks inconclusive loci with a new `REVIEW` VCF FILTER; loci with fewer than 30 reads are reported as missing genotypes.
+- `trgt merge` now preserves the `REVIEW` filter of merged records.
+
 ## [5.1.0]
 
 - **Important changes**:

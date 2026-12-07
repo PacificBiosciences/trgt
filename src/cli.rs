@@ -149,7 +149,7 @@ pub struct GenotypeArgs {
     )]
     pub sample_name: Option<String>,
 
-    /// Genotyping algorithm (size or cluster)
+    /// Genotyping algorithm (size, cluster, ssr or ssr-lrt)
     #[arg(
         long = "genotyper",
         value_name = "GENOTYPER",
@@ -158,6 +158,16 @@ pub struct GenotypeArgs {
         help_heading = "Advanced"
     )]
     pub genotyper: Genotyper,
+
+    /// Error model file for the ssr and ssr-lrt genotypers: aggregated CSV (TSV) where
+    /// rows with tag==pure define P(called copyNumber | true unit x copyNumber).
+    /// When omitted, a built-in default model is used.
+    #[arg(
+        long = "ssr-error-model",
+        value_name = "FILE",
+        help_heading = "Advanced"
+    )]
+    pub ssr_error_model: Option<String>,
 
     /// Scoring function to align to flanks (non-negative values): MISM,GAPO,GAPE
     #[arg(

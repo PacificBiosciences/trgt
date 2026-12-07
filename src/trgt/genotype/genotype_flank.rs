@@ -6,18 +6,102 @@ use std::{cmp::Ordering, collections::BTreeMap};
 
 type Profile = Vec<Option<bool>>;
 
+/// Layer A (flank dual-template evidence) hit thresholds.
+///
+/// A flank SNV qualifies when the minor allele fraction is >= 25%, the site
+/// is covered by >= 40 reads, and >= 12 reads carry the minor base. Meeting
+/// the thresholds for any single SNV proves two DNA templates exist, so the
+/// locus is heterozygous regardless of the length model.
+pub const LAYER_A_MINOR_FRAC: f64 = 0.25;
+pub const LAYER_A_MIN_TOTAL_READS: usize = 40;
+pub const LAYER_A_MIN_MINOR_READS: usize = 12;
+
 pub fn genotype(
     reads: &[&LocusRead],
     tr_seqs: &[&[u8]],
     region: &GenomicRegion,
 ) -> Option<(Gt, Vec<Vec<u8>>, Vec<i32>)> {
-    let (trs_by_allele, mut allele_assignment) = get_trs_with_hp(reads, tr_seqs)
+    let (trs_by_allele, allele_assignment) = get_trs_with_hp(reads, tr_seqs)
         .or_else(|| get_trs_with_clustering(reads, tr_seqs, region))?;
 
+    build_result(trs_by_allele, allele_assignment)
+}
+
+/// Layer A genotyping: heterozygous call from flank dual-template evidence.
+///
+/// Runs the SNV/clustering path only (hp tags are not Layer A evidence).
+/// Returns `Some` only when at least one flank SNV passes the hit
+/// thresholds; the caller should fall back to the length model otherwise.
+pub fn layer_a(
+    reads: &[&LocusRead],
+    tr_seqs: &[&[u8]],
+    region: &GenomicRegion,
+) -> Option<(Gt, Vec<Vec<u8>>, Vec<i32>)> {
+    if reads.len() < LAYER_A_MIN_TOTAL_READS {
+        return None;
+    }
+
+    let analysis_region = get_analysis_region(reads, region);
+    let snvs = call_snvs(reads, region, 0.20, analysis_region);
+    if !has_informative_snv(reads, &snvs) {
+        return None;
+    }
+
+    let (trs_by_allele, allele_assignment) = get_trs_with_clustering(reads, tr_seqs, region)?;
+    build_result(trs_by_allele, allele_assignment)
+}
+
+/// Whether any called SNV meets the Layer A hit thresholds.
+///
+/// "Total reads" counts reads covering the SNV position; the minor base is
+/// the less frequent of {reference, alternate} at that site.
+fn has_informative_snv(reads: &[&LocusRead], snvs: &[u32]) -> bool {
+    for &pos in snvs {
+        let pos = pos as i64;
+        let (mut covered, mut alt) = (0usize, 0usize);
+        for read in reads {
+            // Same coverage convention as get_profiles: [ref_start, ref_end]
+            // inclusive on both ends.
+            if read.ref_start <= pos && pos <= read.ref_end {
+                covered += 1;
+                if read
+                    .mismatch_positions
+                    .as_deref()
+                    .unwrap_or(&[])
+                    .contains(&(pos as u32))
+                {
+                    alt += 1;
+                }
+            }
+        }
+        if covered == 0 {
+            continue;
+        }
+        let minor = alt.min(covered - alt);
+        if covered >= LAYER_A_MIN_TOTAL_READS
+            && minor >= LAYER_A_MIN_MINOR_READS
+            && minor as f64 / covered as f64 >= LAYER_A_MINOR_FRAC
+        {
+            return true;
+        }
+    }
+    false
+}
+
+/// Build the final genotype/alleles/classification from two allele groups.
+fn build_result(
+    trs_by_allele: [Vec<&[u8]>; 2],
+    mut allele_assignment: Vec<i32>,
+) -> Option<(Gt, Vec<Vec<u8>>, Vec<i32>)> {
     let mut gt = Gt::new();
     let mut alleles = Vec::new();
 
     for trs in trs_by_allele {
+        // Defensive: an assignment split that leaves one group empty cannot
+        // produce a diploid genotype.
+        if trs.is_empty() {
+            return None;
+        }
         let (backbone, frequency) = simple_consensus(&trs)?;
         const MIN_FREQ_TO_ALIGN: f64 = 0.5;
         let allele = if frequency < MIN_FREQ_TO_ALIGN {
@@ -777,5 +861,95 @@ mod tests {
         let profiles = get_profiles(&reads.iter().collect_vec(), &snvs, &region);
         assert_eq!(profiles.len(), 1);
         assert_eq!(profiles[0], vec![Some(false), Some(false)]);
+    }
+
+    // ---------- layer_a ----------
+
+    #[test]
+    fn layer_a_hits_same_length_heterozygote() {
+        // PG05-style scenario: both alleles have identical TR length, but a
+        // flank SNV is present at a 50/50 split → heterozygous by sequence
+        // evidence alone. 40 reads, SNV at left-flank position 1.
+        let region = GenomicRegion::new("chr1", 6, 14).unwrap();
+        let specs: Vec<TestRead> = (0..40)
+            .map(|i| TestRead {
+                left_flank: if i % 2 == 0 { b"XX====" } else { b"X=====" },
+                tr_seq: b"TATATATA",
+                right_flank: b"=======",
+                ref_start: 0,
+                hp_tag: None,
+            })
+            .collect();
+        let reads = make_reads(&specs);
+        let tr_seqs: Vec<&[u8]> = reads.iter().map(|r| &r.bases[..]).collect_vec();
+
+        let result = layer_a(&reads.iter().collect_vec(), &tr_seqs, &region);
+        let (gt, alleles, assignment) = result.expect("layer A should hit");
+
+        assert_eq!(gt.len(), 2);
+        assert_eq!(gt[0].size, 8);
+        assert_eq!(gt[1].size, 8);
+        assert_eq!(alleles, vec![b"TATATATA".to_vec(); 2]);
+        // Input order alternates the two flank haplotypes, so the read
+        // classification alternates with it.
+        let expected: Vec<i32> = (0..40).map(|i| (i % 2) as i32).collect();
+        assert_eq!(assignment, expected);
+    }
+
+    #[test]
+    fn layer_a_misses_on_hom_snv() {
+        // All reads share both flank alleles: no dual-template evidence.
+        let region = GenomicRegion::new("chr1", 6, 14).unwrap();
+        let specs: Vec<TestRead> = (0..40)
+            .map(|i| TestRead {
+                left_flank: b"XX====",
+                tr_seq: b"TATATATA",
+                right_flank: b"=======",
+                ref_start: 0,
+                hp_tag: None,
+            })
+            .collect();
+        let reads = make_reads(&specs);
+        let tr_seqs: Vec<&[u8]> = reads.iter().map(|r| &r.bases[..]).collect_vec();
+
+        assert!(layer_a(&reads.iter().collect_vec(), &tr_seqs, &region).is_none());
+    }
+
+    #[test]
+    fn layer_a_misses_below_read_count_threshold() {
+        let region = GenomicRegion::new("chr1", 6, 14).unwrap();
+        let specs: Vec<TestRead> = (0..(LAYER_A_MIN_TOTAL_READS - 1))
+            .map(|i| TestRead {
+                left_flank: if i % 2 == 0 { b"XX====" } else { b"X=====" },
+                tr_seq: b"TATATATA",
+                right_flank: b"=======",
+                ref_start: 0,
+                hp_tag: None,
+            })
+            .collect();
+        let reads = make_reads(&specs);
+        let tr_seqs: Vec<&[u8]> = reads.iter().map(|r| &r.bases[..]).collect_vec();
+
+        assert!(layer_a(&reads.iter().collect_vec(), &tr_seqs, &region).is_none());
+    }
+
+    #[test]
+    fn layer_a_counts_minor_base_not_alt_base() {
+        // 32/40 reads carry the alternate base at position 1 (80%): the
+        // minor base is the reference at 8/40 = 20%, below the 25% gate.
+        let region = GenomicRegion::new("chr1", 6, 14).unwrap();
+        let specs: Vec<TestRead> = (0..40)
+            .map(|i| TestRead {
+                left_flank: if i % 5 == 0 { b"X=====" } else { b"XX====" },
+                tr_seq: b"TATATATA",
+                right_flank: b"=======",
+                ref_start: 0,
+                hp_tag: None,
+            })
+            .collect();
+        let reads = make_reads(&specs);
+        let tr_seqs: Vec<&[u8]> = reads.iter().map(|r| &r.bases[..]).collect_vec();
+
+        assert!(layer_a(&reads.iter().collect_vec(), &tr_seqs, &region).is_none());
     }
 }

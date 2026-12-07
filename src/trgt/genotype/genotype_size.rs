@@ -74,7 +74,7 @@ fn get_len_hist(seqs: &[&[u8]]) -> (Vec<usize>, Vec<usize>) {
     (unique_lens, unique_len_counts)
 }
 
-fn get_seq_hist(mut seqs: Vec<&[u8]>) -> (Vec<&[u8]>, Vec<usize>) {
+pub(crate) fn get_seq_hist(mut seqs: Vec<&[u8]>) -> (Vec<&[u8]>, Vec<usize>) {
     seqs.sort();
     let mut unique_seqs = Vec::new();
     let mut seq_counts = Vec::new();
@@ -86,7 +86,7 @@ fn get_seq_hist(mut seqs: Vec<&[u8]>) -> (Vec<&[u8]>, Vec<usize>) {
     (unique_seqs, seq_counts)
 }
 
-fn split<'a>(
+pub(crate) fn split<'a>(
     allele_lens: ArrayVec<usize, 2>,
     seqs: &'a [&'a [u8]],
     counts: &'a [usize],
