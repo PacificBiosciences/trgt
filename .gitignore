@@ -1,5 +1,9 @@
 /.codebuddy
-/job_desc
+/task_desc
 /target
 /runs
 __pycache__/
+
+
+/trgt/target
+/pipeline
