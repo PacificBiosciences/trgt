@@ -5,7 +5,8 @@ dataset included in this repository.
 
 ## Prerequisites
 
-- Download the [latest TRGT release](https://github.com/PacificBiosciences/trgt/releases)
+- Download the **6.0.0-rc1** Linux binary from the [TRGT releases page](https://github.com/PacificBiosciences/trgt/releases).
+  Select the pre-release rather than the 5.1.0 stable release.
 - Download the [example dataset](https://github.com/PacificBiosciences/trgt/tree/main/example)
 - Install recent versions of `samtools` and `bcftools`
 
@@ -25,11 +26,10 @@ fourth column. For this example, the single entry looks like:
 
 ```bash
 $ cat example/repeat.bed
-chrA    10000    10061    ID=TR1;MOTIFS=CAG;STRUC=<TR>
+chrA    10001    10061    ID=TR1;MOTIFS=CAG
 ```
 
-`ID` names the locus (`TR1`), `MOTIFS` lists the repeat unit(s) and the `STRUC`
-field can be always set to value `<TR>`.
+`ID` names the locus (`TR1`) and `MOTIFS` lists the repeat unit(s).
 
 ## Genotyping repeats
 
@@ -45,26 +45,40 @@ To genotype the repeat, run:
 Two primary outputs are created:
 
 - `sample.vcf.gz` – genotypes and per-allele statistics
-- `sample.spanning.bam` – read segments that fully span each repeat
+- `sample.spanning.bam` – retained spanning and one-sided flanking read evidence
+
+The VCF genotype can also be influenced by one-sided flanking read evidence for
+long repeats. Those retained flanking reads are included in `.spanning.bam` and
+carry allele assignments in their `AL` tags.
 
 For example, use `bcftools` to examine the first (and only) record of the VCF
 file:
 
 ```bash
 $ bcftools view --no-header sample.vcf.gz | head -n 1
-#CHROM  POS  ID  REF  ALT  QUAL  FILTER  INFO  FORMAT  sample
-chrA 10001 . CCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG CCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG . . TRID=TR1;END=10061;MOTIFS=CAG;STRUC=<TR> GT:AL:ALLR:SD:MC:MS:AP:AM 1/1:33,33:30-39,33-33:15,14:11,11:0(0-33),0(0-33):1,1:.,.
+chrA 10001 . CCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG CCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG . . TRID=TR1;END=10061;MOTIFS=CAG GT:AL:ALLR:SD:FD:MC:MS:AP:AM 1/1:33,33:30-39,31-34:15,14:0,1:11,11:0(0-33),0(0-33):1,1:.,.
 ```
 
-Note that TRGT prepends a single padding base to each repeat allele sequenece
-(the first base of the string). Ignoring that base, the record tells us that:
+TRGT prepends the base immediately before the repeat to `REF` and each `ALT`.
+Here, `POS=10001` is the one-based position of that padding base (`C`) on
+`chrA`. The repeat spans bases 10002 through 10061, inclusive, which corresponds
+to the zero-based, half-open BED interval `[10001, 10061)`.
 
-- The tandem repeat starts at position 10001 on contig `chrA`
+Excluding the padding base:
+
 - The reference allele sequence of this repeat is
   CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG and contains 20
   copies of the `CAG` motif
 - Both observed alleles have 11 copies of `CAG`, resulting in a homozygous
   non-reference call
+- `ALLR=30-39,31-34` gives the observed repeat-length ranges among each slot's
+  15 and 14 assigned spanning reads (`SD=15,14`), not confidence intervals.
+  Although both consensus alleles are 33 bp long, the ranges differ because
+  homozygous slots keep separate read assignments rather than pooling their
+  reads. Different ranges alone do not establish haplotype-specific variation.
+- `FD=0,1` reports one assigned flanking read in the second slot. Both slots
+  therefore have 15 assigned reads in total (`SD` plus `FD`), but that flanking
+  read does not contribute to `SD` or `ALLR`.
 
 See [vcf_files.md](./vcf_files.md) for a detailed breakdown of the generated VCF files
 and interpretation tips, and refer to [bam_files.md](./bam_files.md) for guidance on
@@ -129,11 +143,11 @@ When you need more in depth analysis on one locus, run the
        --output-prefix sample.TR1
 ```
 
-TRGT writes three files: a FASTA with allele consensus plus flanks, a BAM that
-realigns the spanning reads to those consensus sequences, and a BED that marks
-repeat and flank boundaries. The BAM is already sorted and indexed, so it can be
-loaded directly into IGV or downstream tooling. If you need longer
-flanks than the defaults, rerun `trgt genotype` with higher values for
+In IGV Desktop, choose **File > Open Session** and open `sample.TR1.igv.xml`
+to see the realigned reads and repeat boundaries on `TR1_0`. Select `TR1_1`
+in the chromosome dropdown to inspect the second allele.
+Keep the session beside the FASTA, BAM, BED, and their indexes if you move it.
+If you need longer flanks, rerun `trgt genotype` with higher values for
 `--flank-len` and `--output-flank-len`.
 
 See the [deepdive guide](./deepdive.md) for advanced usage and a

@@ -5,15 +5,16 @@
 <h3 align="center">Tandem repeat genotyping tool for HiFi sequencing data</h3>
 
 TRGT is a tool for targeted genotyping of tandem repeats from PacBio HiFi data.
-In addition to the basic size genotyping, TRGT profiles sequence composition,
-mosaicism, and CpG methylation of each analyzed repeat and visualization of
-reads overlapping the repeats.
+In addition to likelihood-based tandem repeat genotyping, TRGT profiles
+sequence composition, mosaicism, and CpG methylation of each analyzed repeat
+and visualizes reads overlapping the repeats.
 
 ## Version information
 
-Current version: **5.1.0**.
+- Current stable release: **5.1.0**
+- Current pre-release: **6.0.0-rc1** (binary-only; for evaluation, not production)
 
-For a complete changelog, see the [changelog](CHANGELOG.md) or the git history.
+See the [changelog](CHANGELOG.md) for release details.
 
 ## Active development warning
 

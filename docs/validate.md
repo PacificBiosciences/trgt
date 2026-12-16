@@ -10,7 +10,7 @@ bounds, and that the required annotations are present.
 
 - Reference genome (`--genome`): must point to the same FASTA file used during genotyping.
 - Repeat catalog (`--repeats`): accepts uncompressed or BGZF-compressed BED files. Each line must follow TRGT’s four-column format:
-```chrom  start  end  ID=<ID>;MOTIFS=<motif1,...>;STRUC=<structure>```
+```chrom  start  end  ID=<ID>;MOTIFS=<motif1,...>```
 
 ## What is validated?
 
@@ -19,6 +19,8 @@ that the repeat interval plus any requested flanks remain within sequence
 bounds. Whenever a locus fails validation, an error message is printed with
 the 1-based line number. Execution continues so you get a full list of issues in
 a single pass.
+The command exits with status `1` if any locus fails validation, and `0` if all
+loci pass.
 
 ## Example usage
 

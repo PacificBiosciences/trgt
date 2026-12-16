@@ -7,17 +7,15 @@ mandatory fields:
 
 - Repeat identifier (`ID`). The identifier must be globally unique.
 - The comma-separated list of repeat motifs (`MOTIFS`) specifying all possible
-  motifs that can appear in this region. In particular, each motif present in
-  the `STRUC` field must also be present in this field.
-- Repeat region structure (`STRUC`) field is required, although it is not
-  currently used by TRGT. It is typically set to `STRUC=<TR>`. This field will
-  be used in the future versions of the tool for defining population structure
-  of complex repeat regions.
+  motifs that can appear in this region.
+
+Other `KEY=VALUE` fields are ignored. Catalogs from earlier TRGT versions may
+include a `STRUC` field, TRGT accepts and ignores it.
 
 For example, consider this definition of tandem repeat:
 
 ```bash
-chr4  3074876  3074966  ID=HTT;MOTIFS=CAG,CCG;STRUC=<TR>
+chr4  3074876  3074966  ID=HTT;MOTIFS=CAG,CCG
 ```
 
 It tells us that the repeat region has coordinates chr4:3074876-3074966.

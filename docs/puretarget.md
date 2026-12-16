@@ -94,15 +94,17 @@ available reads are used for the analysis:
 
 ### 2. What does --preset targeted do?
 
-The `--preset targeted` command-line option make the following changes on TRGT:
+The `--preset targeted` command-line option makes the following changes on TRGT:
 
 1. It disables filtration of reads based on the `rq` tag. By default TRGT only
    uses reads with `rq >= 0.98`
-2. It sets the `--genotyper cluster` flag, which assigns reads to alleles based
-   on the sequence composition, and not just the individual STR size of each
-   read
+2. It increases the maximum locus depth to support high-depth targeted assays
 3. It uses an alignment scoring for flanking sequences that is optimized for
    all types of reads (e.g., penalizing opening gaps less severely).
+4. It turns off the WGS genotype prior and run-length error modeling for
+   homopolymers and dinucleotide repeats.
+5. By default, it uses only spanning reads and skips regional SNP inference.
+   TRGT still uses `HP` tags when available.
 
 ### 3. My output does not have an expected repeat expansion
 

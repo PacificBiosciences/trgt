@@ -1,7 +1,38 @@
-
 # Changelog
 
 Any changes to TRGT are noted below:
+
+## [6.0.0-rc1] (prerelease)
+
+This binary-only pre-release is for evaluation only and is not meant for production use. It is intended to gather feedback from interested users. As with previous releases, we will publish the full source code with the official 6.0.0 release, along with a more comprehensive changelog.
+
+### Genotyping
+- A single likelihood-based genotyper replaces the previous size and clustering genotypers for whole-genome and targeted data.
+- TRGT now incorporates haplotype information directly into genotype selection and read-to-allele assignment.
+- TRGT now uses [waffle-con](https://github.com/PacificBiosciences/waffle_con) to reconstruct allele consensus sequences.
+- Added experimental support for flanking reads (reads that partially span the repeat), enabling TRGT to detect expansions longer than individual HiFi reads.
+- TRGT now uses SNPs across a wider region to inform genotyping.
+- TRGT is now much better at correcting errors in homopolymer and dinucleotide repeats.
+- TRGT is now better and faster at detecting repeat boundaries, including near boundary indels and in flanks that resemble the repeat.
+
+Flanking reads, regional SNP inference, and run-length error modeling are enabled by default with `--preset wgs` and disabled by default with `--preset targeted`.
+
+### Command-line options
+- Removed the `--genotyper` option.
+- Added options to control phasing, flanking reads, run-length error modeling, and motif healing. See the [CLI documentation](docs/cli.md) for details.
+
+### Output and compatibility
+- Added the VCF `FD` field to report the number of assigned flanking reads per allele.
+- The `.spanning.bam` file now includes flanking reads. `FL` records the actual flank lengths, and TRGT no longer writes the `MO` tag.
+- Corrected the order of CpG methylation calls when clipping reverse-strand reads. This can change BAM `MC` and VCF `AM` values without changing the genotype.
+- TRGT no longer writes the `STRUC` field. Existing repeat catalogs containing this field remain supported.
+- `trgt merge` now only accepts VCF and BCF files produced by TRGT 1.0.0 or later.
+
+### Other improvements and fixes
+- Allele and waterfall plots now distinguish spanning and flanking reads, indicate where flanking reads end within the repeat, and label flank-only lengths as lower bounds.
+- HMM optimizations reduced the overall runtime of genotyping by 10% and peak memory by 66%.
+- `trgt deepdive` now writes an IGV Desktop session that opens the allele consensus, realigned reads, and repeat boundaries together.
+- Numerous other improvements and fixes.
 
 ## [5.1.0]
 

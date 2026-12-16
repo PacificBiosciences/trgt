@@ -10,15 +10,18 @@ supporting it.
 - `--plot-type allele` (default) renders one panel per allele, showing the
   consensus allele sequence and how each HiFi read aligns to it, including
   mismatches, insertions, and deletions.
-- `--plot-type waterfall` skips alignment and instead renders the repeat-spanning
-  portion of each read end-to-end, which makes mosaic or heterogeneous repeats
-  easier to identify.
+- `--plot-type waterfall` aligns only the flanks and renders each read's repeat
+  sequence end-to-end, which makes mosaic or heterogeneous repeats easier to
+  identify.
 - `--show motifs` (default) colors each motif class so repeated sequences stand
   out against the surrounding flanks, while `--show meth` annotates CpG sites
   with 5mCpG methylation levels.
 - `--squished` compacts spacing for high coverage targeted data, and
   `--max-allele-reads` limits how many reads appear in each panel when coverage
-  would otherwise overwhelm the plot.
+  would otherwise overwhelm the plot. Each allele's spanning, left-flanking, and
+  right-flanking reads share that limit in proportion to their counts, each
+  kind keeps at least one read while the limit allows, and the reads kept of
+  each kind spread evenly across that kind's repeat lengths.
 
 ## An HTT repeat in the HG002 sample
 
@@ -49,6 +52,31 @@ in an alignment view.
 | <img src="figures/HTT-waterfall.png" width="800" alt="TRGT waterfall plot for HTT"/> |
 | :---: |
 | Waterfall view of the same HiFi reads, showing the repeat-spanning segment without alignment. |
+
+## Flanking reads
+
+When TRGT genotypes with flanking reads, the evidence BAM also holds reads that
+reach only one flank of the repeat. Both plot types draw them:
+
+- The allele plot stacks each allele's spanning, left-flanking, and
+  right-flanking reads in separate groups, with a small gap between groups.
+  Left-flanking reads line up with the left flank and right-flanking reads
+  with the right flank. Plots without flanking reads keep one stack per allele.
+- The waterfall plot draws spanning, left-flanking, and right-flanking reads in
+  separate panels. Each scale shows the longest repeat segment observed in that
+  panel. The flanking scales show a lower bound (for example, `≥9806bp`)
+  because those reads do not reach the opposite flank.
+- In both plots, a small black triangle marks the end where a flanking read
+  stops inside the repeat. It points toward the flank that the read does not
+  reach.
+- In the allele plot, an allele that no spanning read supports (`SD` adds up to
+  0 over its slots in the VCF) has a lower-bound scale label, such as
+  `≥12602bp`, because its length comes from flanking reads alone.
+
+Setting `--flank-len 0` hides the flank sequences without changing the panels,
+groups, or labels. The waterfall scales describe the reads drawn, so with
+`--max-allele-reads` they describe the sampled reads, not every read in the
+BAM.
 
 ## Comparing plot styles on FMR1
 
