@@ -1,0 +1,5391 @@
+[
+  {
+    "expected": {
+      "alleles": [
+        79
+      ],
+      "genotype": "79",
+      "n_reads": 334,
+      "n_regions": 4,
+      "phase_support": 0,
+      "region_summary": "R0:12:hom:unit=TCTG;R1:52:hom:unit=TC;R2:9:hom:unit=AAG;R3:6:hom:unit=AG",
+      "template_len": 368,
+      "zygosity": "hom"
+    },
+    "name": "real_S01__PM01F",
+    "rec": {
+      "barcode": "S01",
+      "n_reads": 334,
+      "primer": "PM01F",
+      "raw_len_counts": [
+        [
+          262,
+          1
+        ],
+        [
+          323,
+          2
+        ],
+        [
+          326,
+          2
+        ],
+        [
+          332,
+          1
+        ],
+        [
+          359,
+          1
+        ],
+        [
+          361,
+          1
+        ],
+        [
+          362,
+          2
+        ],
+        [
+          363,
+          2
+        ],
+        [
+          364,
+          24
+        ],
+        [
+          365,
+          11
+        ],
+        [
+          366,
+          101
+        ],
+        [
+          367,
+          17
+        ],
+        [
+          368,
+          149
+        ],
+        [
+          369,
+          6
+        ],
+        [
+          370,
+          12
+        ],
+        [
+          371,
+          1
+        ],
+        [
+          372,
+          1
+        ]
+      ],
+      "regions": [
+        {
+          "counts": [
+            [
+              11,
+              2
+            ],
+            [
+              12,
+              326
+            ],
+            [
+              13,
+              5
+            ]
+          ],
+          "counts_adj": [
+            [
+              11,
+              2
+            ],
+            [
+              12,
+              326
+            ],
+            [
+              13,
+              5
+            ]
+          ],
+          "counts_ext": [
+            [
+              23,
+              2
+            ],
+            [
+              24,
+              326
+            ],
+            [
+              25,
+              5
+            ]
+          ],
+          "counts_raw": [
+            [
+              11,
+              2
+            ],
+            [
+              12,
+              326
+            ],
+            [
+              13,
+              5
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 4,
+          "n_missing": 1,
+          "spec": {
+            "end": 108,
+            "idx": 0,
+            "l_start_t": 66,
+            "left_anchor": "CAACAATGGTTAATTCCAGGAAGT",
+            "left_mode": "anchor",
+            "motifs": "TCTGx3",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 114,
+            "right_anchor": "TTTTTTCTGACTAA",
+            "right_mode": "anchor",
+            "span": 12,
+            "start": 96,
+            "unit": 4
+          }
+        },
+        {
+          "counts": [
+            [
+              10,
+              4
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              45,
+              1
+            ],
+            [
+              46,
+              3
+            ],
+            [
+              47,
+              3
+            ],
+            [
+              48,
+              23
+            ],
+            [
+              49,
+              7
+            ],
+            [
+              50,
+              105
+            ],
+            [
+              51,
+              12
+            ],
+            [
+              52,
+              154
+            ],
+            [
+              53,
+              2
+            ],
+            [
+              54,
+              17
+            ],
+            [
+              55,
+              1
+            ]
+          ],
+          "counts_adj": [
+            [
+              10,
+              4
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              45,
+              1
+            ],
+            [
+              46,
+              3
+            ],
+            [
+              47,
+              3
+            ],
+            [
+              48,
+              23
+            ],
+            [
+              49,
+              7
+            ],
+            [
+              50,
+              105
+            ],
+            [
+              51,
+              12
+            ],
+            [
+              52,
+              154
+            ],
+            [
+              53,
+              2
+            ],
+            [
+              54,
+              17
+            ],
+            [
+              55,
+              1
+            ]
+          ],
+          "counts_ext": [
+            [
+              22,
+              4
+            ],
+            [
+              28,
+              1
+            ],
+            [
+              57,
+              1
+            ],
+            [
+              58,
+              3
+            ],
+            [
+              59,
+              3
+            ],
+            [
+              60,
+              23
+            ],
+            [
+              61,
+              7
+            ],
+            [
+              62,
+              105
+            ],
+            [
+              63,
+              12
+            ],
+            [
+              64,
+              154
+            ],
+            [
+              65,
+              2
+            ],
+            [
+              66,
+              17
+            ],
+            [
+              67,
+              1
+            ]
+          ],
+          "counts_raw": [
+            [
+              10,
+              4
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              45,
+              1
+            ],
+            [
+              46,
+              3
+            ],
+            [
+              47,
+              3
+            ],
+            [
+              48,
+              23
+            ],
+            [
+              49,
+              7
+            ],
+            [
+              50,
+              105
+            ],
+            [
+              51,
+              12
+            ],
+            [
+              52,
+              154
+            ],
+            [
+              53,
+              2
+            ],
+            [
+              54,
+              17
+            ],
+            [
+              55,
+              1
+            ]
+          ],
+          "k_left": 4,
+          "k_right": 6,
+          "n_missing": 1,
+          "spec": {
+            "end": 180,
+            "idx": 1,
+            "l_start_t": 108,
+            "left_anchor": "CACCCGTTTTTTCT",
+            "left_mode": "anchor",
+            "motifs": "TCx26",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 186,
+            "right_anchor": "CATTTTCATCACCATGCTTTCTCA",
+            "right_mode": "anchor",
+            "span": 52,
+            "start": 128,
+            "unit": 2
+          }
+        },
+        {
+          "counts": [
+            [
+              6,
+              2
+            ],
+            [
+              9,
+              327
+            ],
+            [
+              10,
+              4
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          "counts_adj": [
+            [
+              6,
+              2
+            ],
+            [
+              9,
+              327
+            ],
+            [
+              10,
+              4
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          "counts_ext": [
+            [
+              18,
+              2
+            ],
+            [
+              21,
+              327
+            ],
+            [
+              22,
+              4
+            ],
+            [
+              23,
+              1
+            ]
+          ],
+          "counts_raw": [
+            [
+              6,
+              2
+            ],
+            [
+              9,
+              327
+            ],
+            [
+              10,
+              4
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 285,
+            "idx": 2,
+            "l_start_t": 246,
+            "left_anchor": "AACGCTCACCATGGGGCACAAGCG",
+            "left_mode": "anchor",
+            "motifs": "AAGx3",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 291,
+            "right_anchor": "AAGAAACGCTCACGACCGACGGGG",
+            "right_mode": "anchor",
+            "span": 9,
+            "start": 276,
+            "unit": 3
+          }
+        },
+        {
+          "counts": [
+            [
+              6,
+              331
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "counts_adj": [
+            [
+              6,
+              331
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "counts_ext": [
+            [
+              18,
+              331
+            ],
+            [
+              19,
+              3
+            ]
+          ],
+          "counts_raw": [
+            [
+              6,
+              331
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 327,
+            "idx": 3,
+            "l_start_t": 291,
+            "left_anchor": "AAGAAACGCTCACGACCGACGGGG",
+            "left_mode": "anchor",
+            "motifs": "AGx3",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 333,
+            "right_anchor": "CCGGCTGAGCTCGACAACCCGCTA",
+            "right_mode": "anchor",
+            "span": 6,
+            "start": 321,
+            "unit": 2
+          }
+        }
+      ],
+      "template_len": 368,
+      "vec_counts": [
+        {
+          "count": 1,
+          "vec": [
+            11,
+            46,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            11,
+            50,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            12,
+            10,
+            6,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            12,
+            10,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            12,
+            16,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            12,
+            45,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            12,
+            46,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            12,
+            47,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            12,
+            47,
+            9,
+            7
+          ]
+        },
+        {
+          "count": 21,
+          "vec": [
+            12,
+            48,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            12,
+            48,
+            10,
+            6
+          ]
+        },
+        {
+          "count": 7,
+          "vec": [
+            12,
+            49,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 103,
+          "vec": [
+            12,
+            50,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            12,
+            50,
+            10,
+            6
+          ]
+        },
+        {
+          "count": 11,
+          "vec": [
+            12,
+            51,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            12,
+            51,
+            11,
+            6
+          ]
+        },
+        {
+          "count": 150,
+          "vec": [
+            12,
+            52,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            12,
+            52,
+            9,
+            7
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            12,
+            52,
+            10,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            12,
+            53,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 13,
+          "vec": [
+            12,
+            54,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            12,
+            54,
+            9,
+            7
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            12,
+            55,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            13,
+            52,
+            9,
+            6
+          ]
+        },
+        {
+          "count": 3,
+          "vec": [
+            13,
+            54,
+            9,
+            6
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        21,
+        27
+      ],
+      "genotype": "21/27",
+      "n_reads": 61,
+      "n_regions": 2,
+      "phase_support": 61,
+      "region_summary": "R0:12/18:het:unit=CTG;R1:9:hom:unit=TTG",
+      "template_len": 181,
+      "zygosity": "het"
+    },
+    "name": "real_S02__PM28F",
+    "rec": {
+      "barcode": "S02",
+      "n_reads": 61,
+      "primer": "PM28F",
+      "raw_len_counts": [
+        [
+          174,
+          1
+        ],
+        [
+          175,
+          25
+        ],
+        [
+          181,
+          35
+        ]
+      ],
+      "regions": [
+        {
+          "counts": [
+            [
+              12,
+              26
+            ],
+            [
+              18,
+              35
+            ]
+          ],
+          "counts_adj": [
+            [
+              12,
+              26
+            ],
+            [
+              18,
+              35
+            ]
+          ],
+          "counts_ext": [
+            [
+              24,
+              26
+            ],
+            [
+              30,
+              35
+            ]
+          ],
+          "counts_raw": [
+            [
+              12,
+              26
+            ],
+            [
+              18,
+              35
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 105,
+            "idx": 0,
+            "l_start_t": 57,
+            "left_anchor": "AGCCTGCTGTCCCATCTGCTGAGG",
+            "left_mode": "anchor",
+            "motifs": "CTGx6",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 111,
+            "right_anchor": "CGGCGATTGCTGTGAGCCAGCAGG",
+            "right_mode": "anchor",
+            "span": 18,
+            "start": 87,
+            "unit": 3
+          }
+        },
+        {
+          "counts": [
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              60
+            ]
+          ],
+          "counts_adj": [
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              60
+            ]
+          ],
+          "counts_ext": [
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              60
+            ]
+          ],
+          "counts_raw": [
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              60
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 0,
+          "n_missing": 0,
+          "spec": {
+            "end": 180,
+            "idx": 1,
+            "l_start_t": 141,
+            "left_anchor": "CACCTGTGCCTGCTGTAACGGAGA",
+            "left_mode": "anchor",
+            "motifs": "TTGx3",
+            "pad_l": 6,
+            "pad_r": 0,
+            "r_start_t": 180,
+            "right_anchor": "C",
+            "right_mode": "suffix",
+            "span": 9,
+            "start": 171,
+            "unit": 3
+          }
+        }
+      ],
+      "template_len": 181,
+      "vec_counts": [
+        {
+          "count": 1,
+          "vec": [
+            12,
+            8
+          ]
+        },
+        {
+          "count": 25,
+          "vec": [
+            12,
+            9
+          ]
+        },
+        {
+          "count": 35,
+          "vec": [
+            18,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        47,
+        55
+      ],
+      "genotype": "47/55",
+      "n_reads": 80,
+      "n_regions": 3,
+      "phase_support": 80,
+      "region_summary": "R0:30/38:het:unit=CT,TC,AC;R1:8:hom:unit=TA;R2:9:hom:unit=CAG",
+      "template_len": 176,
+      "zygosity": "het"
+    },
+    "name": "real_S17__PM25F",
+    "rec": {
+      "barcode": "S17",
+      "n_reads": 80,
+      "primer": "PM25F",
+      "raw_len_counts": [
+        [
+          165,
+          1
+        ],
+        [
+          166,
+          3
+        ],
+        [
+          168,
+          27
+        ],
+        [
+          174,
+          4
+        ],
+        [
+          175,
+          1
+        ],
+        [
+          176,
+          44
+        ]
+      ],
+      "regions": [
+        {
+          "counts": [
+            [
+              26,
+              1
+            ],
+            [
+              28,
+              3
+            ],
+            [
+              30,
+              27
+            ],
+            [
+              36,
+              3
+            ],
+            [
+              38,
+              46
+            ]
+          ],
+          "counts_adj": [
+            [
+              26,
+              1
+            ],
+            [
+              28,
+              3
+            ],
+            [
+              30,
+              27
+            ],
+            [
+              36,
+              3
+            ],
+            [
+              38,
+              46
+            ]
+          ],
+          "counts_ext": [
+            [
+              38,
+              1
+            ],
+            [
+              40,
+              3
+            ],
+            [
+              42,
+              27
+            ],
+            [
+              48,
+              3
+            ],
+            [
+              50,
+              46
+            ]
+          ],
+          "counts_raw": [
+            [
+              26,
+              1
+            ],
+            [
+              28,
+              3
+            ],
+            [
+              30,
+              27
+            ],
+            [
+              36,
+              3
+            ],
+            [
+              38,
+              46
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 4,
+          "n_missing": 0,
+          "spec": {
+            "end": 69,
+            "idx": 0,
+            "l_start_t": 1,
+            "left_anchor": "ACTCTCCCTCTAAAATATCAGACA",
+            "left_mode": "anchor",
+            "motifs": "CTx7;TCx3;ACx8",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 75,
+            "right_anchor": "AGACGTGAGATGAGAGG",
+            "right_mode": "anchor",
+            "span": 38,
+            "start": 31,
+            "unit": 2
+          }
+        },
+        {
+          "counts": [
+            [
+              6,
+              1
+            ],
+            [
+              8,
+              78
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "counts_adj": [
+            [
+              6,
+              1
+            ],
+            [
+              8,
+              78
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "counts_ext": [
+            [
+              18,
+              1
+            ],
+            [
+              20,
+              78
+            ],
+            [
+              21,
+              1
+            ]
+          ],
+          "counts_raw": [
+            [
+              6,
+              1
+            ],
+            [
+              8,
+              78
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "k_left": 4,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 100,
+            "idx": 1,
+            "l_start_t": 69,
+            "left_anchor": "ATACCTAGACGTGAGAT",
+            "left_mode": "anchor",
+            "motifs": "TAx4",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 106,
+            "right_anchor": "CATGGAGAGCAAGAGGATTTCACC",
+            "right_mode": "anchor",
+            "span": 8,
+            "start": 92,
+            "unit": 2
+          }
+        },
+        {
+          "counts": [
+            [
+              9,
+              80
+            ]
+          ],
+          "counts_adj": [
+            [
+              9,
+              80
+            ]
+          ],
+          "counts_ext": [
+            [
+              15,
+              80
+            ]
+          ],
+          "counts_raw": [
+            [
+              9,
+              80
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 0,
+          "n_missing": 0,
+          "spec": {
+            "end": 172,
+            "idx": 2,
+            "l_start_t": 133,
+            "left_anchor": "GCAACAAACAGTAGCTGCACAAGA",
+            "left_mode": "anchor",
+            "motifs": "CAGx3",
+            "pad_l": 6,
+            "pad_r": 0,
+            "r_start_t": 172,
+            "right_anchor": "AAGC",
+            "right_mode": "suffix",
+            "span": 9,
+            "start": 163,
+            "unit": 3
+          }
+        }
+      ],
+      "template_len": 176,
+      "vec_counts": [
+        {
+          "count": 1,
+          "vec": [
+            26,
+            9,
+            9
+          ]
+        },
+        {
+          "count": 3,
+          "vec": [
+            28,
+            8,
+            9
+          ]
+        },
+        {
+          "count": 27,
+          "vec": [
+            30,
+            8,
+            9
+          ]
+        },
+        {
+          "count": 3,
+          "vec": [
+            36,
+            8,
+            9
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            38,
+            6,
+            9
+          ]
+        },
+        {
+          "count": 45,
+          "vec": [
+            38,
+            8,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        37,
+        55
+      ],
+      "genotype": "37/55",
+      "n_reads": 199,
+      "n_regions": 2,
+      "phase_support": 194,
+      "region_summary": "R0:34/46:het:unit=TC;R1:3/9:het:unit=GCT",
+      "template_len": 283,
+      "zygosity": "het"
+    },
+    "name": "real_S03__PM03F",
+    "rec": {
+      "barcode": "S03",
+      "n_reads": 199,
+      "primer": "PM03F",
+      "raw_len_counts": [
+        [
+          255,
+          1
+        ],
+        [
+          257,
+          4
+        ],
+        [
+          259,
+          9
+        ],
+        [
+          260,
+          3
+        ],
+        [
+          261,
+          27
+        ],
+        [
+          262,
+          3
+        ],
+        [
+          263,
+          76
+        ],
+        [
+          264,
+          3
+        ],
+        [
+          265,
+          5
+        ],
+        [
+          267,
+          9
+        ],
+        [
+          269,
+          1
+        ],
+        [
+          271,
+          1
+        ],
+        [
+          277,
+          1
+        ],
+        [
+          279,
+          3
+        ],
+        [
+          281,
+          16
+        ],
+        [
+          282,
+          2
+        ],
+        [
+          283,
+          28
+        ],
+        [
+          285,
+          6
+        ],
+        [
+          287,
+          1
+        ]
+      ],
+      "regions": [
+        {
+          "counts": [
+            [
+              24,
+              1
+            ],
+            [
+              28,
+              5
+            ],
+            [
+              30,
+              10
+            ],
+            [
+              32,
+              27
+            ],
+            [
+              33,
+              1
+            ],
+            [
+              34,
+              80
+            ],
+            [
+              36,
+              8
+            ],
+            [
+              38,
+              9
+            ],
+            [
+              40,
+              2
+            ],
+            [
+              42,
+              4
+            ],
+            [
+              44,
+              16
+            ],
+            [
+              46,
+              29
+            ],
+            [
+              48,
+              6
+            ],
+            [
+              50,
+              1
+            ]
+          ],
+          "counts_adj": [
+            [
+              24,
+              1
+            ],
+            [
+              28,
+              5
+            ],
+            [
+              30,
+              10
+            ],
+            [
+              32,
+              27
+            ],
+            [
+              33,
+              1
+            ],
+            [
+              34,
+              80
+            ],
+            [
+              36,
+              8
+            ],
+            [
+              38,
+              9
+            ],
+            [
+              40,
+              2
+            ],
+            [
+              42,
+              4
+            ],
+            [
+              44,
+              16
+            ],
+            [
+              46,
+              29
+            ],
+            [
+              48,
+              6
+            ],
+            [
+              50,
+              1
+            ]
+          ],
+          "counts_ext": [
+            [
+              36,
+              1
+            ],
+            [
+              40,
+              5
+            ],
+            [
+              42,
+              10
+            ],
+            [
+              44,
+              27
+            ],
+            [
+              45,
+              1
+            ],
+            [
+              46,
+              80
+            ],
+            [
+              48,
+              8
+            ],
+            [
+              50,
+              9
+            ],
+            [
+              52,
+              2
+            ],
+            [
+              54,
+              4
+            ],
+            [
+              56,
+              16
+            ],
+            [
+              58,
+              29
+            ],
+            [
+              60,
+              6
+            ],
+            [
+              62,
+              1
+            ]
+          ],
+          "counts_raw": [
+            [
+              24,
+              1
+            ],
+            [
+              28,
+              5
+            ],
+            [
+              30,
+              10
+            ],
+            [
+              32,
+              27
+            ],
+            [
+              33,
+              1
+            ],
+            [
+              34,
+              80
+            ],
+            [
+              36,
+              8
+            ],
+            [
+              38,
+              9
+            ],
+            [
+              40,
+              2
+            ],
+            [
+              42,
+              4
+            ],
+            [
+              44,
+              16
+            ],
+            [
+              46,
+              29
+            ],
+            [
+              48,
+              6
+            ],
+            [
+              50,
+              1
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 93,
+            "idx": 0,
+            "l_start_t": 17,
+            "left_anchor": "AGGCAGAGTCCCCCGGGCCCTCAA",
+            "left_mode": "anchor",
+            "motifs": "TCx23",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 99,
+            "right_anchor": "GCAACTTCCGTGCGCATATGCACC",
+            "right_mode": "anchor",
+            "span": 46,
+            "start": 47,
+            "unit": 2
+          }
+        },
+        {
+          "counts": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              139
+            ],
+            [
+              9,
+              58
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "counts_adj": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              139
+            ],
+            [
+              9,
+              58
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "counts_ext": [
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              139
+            ],
+            [
+              21,
+              58
+            ],
+            [
+              22,
+              1
+            ]
+          ],
+          "counts_raw": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              139
+            ],
+            [
+              9,
+              58
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 133,
+            "idx": 1,
+            "l_start_t": 94,
+            "left_anchor": "TGTGCGCAACTTCCGTGCGCATAT",
+            "left_mode": "anchor",
+            "motifs": "GCTx3",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 139,
+            "right_anchor": "AGCCCCCAGCCCCCAGTACCAGAG",
+            "right_mode": "anchor",
+            "span": 9,
+            "start": 124,
+            "unit": 3
+          }
+        }
+      ],
+      "template_len": 283,
+      "vec_counts": [
+        {
+          "count": 1,
+          "vec": [
+            24,
+            9
+          ]
+        },
+        {
+          "count": 5,
+          "vec": [
+            28,
+            3
+          ]
+        },
+        {
+          "count": 10,
+          "vec": [
+            30,
+            3
+          ]
+        },
+        {
+          "count": 27,
+          "vec": [
+            32,
+            3
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            33,
+            3
+          ]
+        },
+        {
+          "count": 80,
+          "vec": [
+            34,
+            3
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            36,
+            2
+          ]
+        },
+        {
+          "count": 6,
+          "vec": [
+            36,
+            3
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            36,
+            9
+          ]
+        },
+        {
+          "count": 9,
+          "vec": [
+            38,
+            3
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            40,
+            3
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            40,
+            9
+          ]
+        },
+        {
+          "count": 3,
+          "vec": [
+            42,
+            9
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            42,
+            10
+          ]
+        },
+        {
+          "count": 16,
+          "vec": [
+            44,
+            9
+          ]
+        },
+        {
+          "count": 29,
+          "vec": [
+            46,
+            9
+          ]
+        },
+        {
+          "count": 6,
+          "vec": [
+            48,
+            9
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            50,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        46,
+        60
+      ],
+      "genotype": "46/60",
+      "n_reads": 260,
+      "n_regions": 5,
+      "phase_support": 235,
+      "region_summary": "R0:5/6:het:unit=GC;R1:16:hom:unit=TGTT;R2:3/9:het:unit=AAG;R3:4/9:het:unit=AAG;R4:18/20:het:unit=TA,TAT",
+      "template_len": 431,
+      "zygosity": "het"
+    },
+    "name": "real_S03__PM07F",
+    "rec": {
+      "barcode": "S03",
+      "n_reads": 260,
+      "primer": "PM07F",
+      "raw_len_counts": [
+        [
+          408,
+          1
+        ],
+        [
+          411,
+          2
+        ],
+        [
+          412,
+          17
+        ],
+        [
+          413,
+          96
+        ],
+        [
+          420,
+          2
+        ],
+        [
+          422,
+          2
+        ],
+        [
+          424,
+          1
+        ],
+        [
+          425,
+          1
+        ],
+        [
+          427,
+          1
+        ],
+        [
+          429,
+          2
+        ],
+        [
+          430,
+          2
+        ],
+        [
+          431,
+          123
+        ],
+        [
+          432,
+          8
+        ],
+        [
+          433,
+          1
+        ],
+        [
+          436,
+          1
+        ]
+      ],
+      "regions": [
+        {
+          "counts": [
+            [
+              5,
+              116
+            ],
+            [
+              6,
+              144
+            ]
+          ],
+          "counts_adj": [
+            [
+              5,
+              116
+            ],
+            [
+              6,
+              144
+            ]
+          ],
+          "counts_ext": [
+            [
+              17,
+              116
+            ],
+            [
+              18,
+              144
+            ]
+          ],
+          "counts_raw": [
+            [
+              5,
+              116
+            ],
+            [
+              6,
+              144
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 50,
+            "idx": 0,
+            "l_start_t": 14,
+            "left_anchor": "GGTCAGGGTACTTCTTGCTGAAAA",
+            "left_mode": "anchor",
+            "motifs": "GCx3",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 56,
+            "right_anchor": "ATTGAACTACTCGATCCAAAGTAA",
+            "right_mode": "anchor",
+            "span": 6,
+            "start": 44,
+            "unit": 2
+          }
+        },
+        {
+          "counts": [
+            [
+              9,
+              14
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              12,
+              7
+            ],
+            [
+              16,
+              234
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              24,
+              2
+            ]
+          ],
+          "counts_adj": [
+            [
+              9,
+              14
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              12,
+              7
+            ],
+            [
+              16,
+              234
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              24,
+              2
+            ]
+          ],
+          "counts_ext": [
+            [
+              21,
+              14
+            ],
+            [
+              22,
+              1
+            ],
+            [
+              24,
+              7
+            ],
+            [
+              28,
+              234
+            ],
+            [
+              29,
+              1
+            ],
+            [
+              32,
+              1
+            ],
+            [
+              36,
+              2
+            ]
+          ],
+          "counts_raw": [
+            [
+              9,
+              14
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              12,
+              7
+            ],
+            [
+              16,
+              234
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              24,
+              2
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 4,
+          "n_missing": 0,
+          "spec": {
+            "end": 109,
+            "idx": 1,
+            "l_start_t": 63,
+            "left_anchor": "TACTCGATCCAAAGTAACTTTGTT",
+            "left_mode": "anchor",
+            "motifs": "TGTTx4",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 115,
+            "right_anchor": "TGGAAAAAAATAAATA",
+            "right_mode": "anchor",
+            "span": 16,
+            "start": 93,
+            "unit": 4
+          }
+        },
+        {
+          "counts": [
+            [
+              3,
+              101
+            ],
+            [
+              6,
+              15
+            ],
+            [
+              9,
+              140
+            ],
+            [
+              10,
+              4
+            ]
+          ],
+          "counts_adj": [
+            [
+              3,
+              101
+            ],
+            [
+              6,
+              15
+            ],
+            [
+              9,
+              140
+            ],
+            [
+              10,
+              4
+            ]
+          ],
+          "counts_ext": [
+            [
+              15,
+              101
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              21,
+              140
+            ],
+            [
+              22,
+              4
+            ]
+          ],
+          "counts_raw": [
+            [
+              3,
+              101
+            ],
+            [
+              6,
+              15
+            ],
+            [
+              9,
+              140
+            ],
+            [
+              10,
+              4
+            ]
+          ],
+          "k_left": 4,
+          "k_right": 4,
+          "n_missing": 0,
+          "spec": {
+            "end": 140,
+            "idx": 2,
+            "l_start_t": 109,
+            "left_anchor": "TTGCAATGGAAAAAAA",
+            "left_mode": "anchor",
+            "motifs": "AAGx3",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 146,
+            "right_anchor": "TAACTAGACAAGAC",
+            "right_mode": "anchor",
+            "span": 9,
+            "start": 131,
+            "unit": 3
+          }
+        },
+        {
+          "counts": [
+            [
+              4,
+              101
+            ],
+            [
+              9,
+              158
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          "counts_adj": [
+            [
+              4,
+              101
+            ],
+            [
+              9,
+              158
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          "counts_ext": [
+            [
+              16,
+              101
+            ],
+            [
+              21,
+              158
+            ],
+            [
+              23,
+              1
+            ]
+          ],
+          "counts_raw": [
+            [
+              4,
+              101
+            ],
+            [
+              9,
+              158
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          "k_left": 4,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 169,
+            "idx": 3,
+            "l_start_t": 140,
+            "left_anchor": "GGAAATTAACTAGA",
+            "left_mode": "anchor",
+            "motifs": "AAGx3",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 175,
+            "right_anchor": "GAAATTAATCATGCACGGTGCACT",
+            "right_mode": "anchor",
+            "span": 9,
+            "start": 160,
+            "unit": 3
+          }
+        },
+        {
+          "counts": [
+            [
+              11,
+              1
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              16,
+              18
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              18,
+              103
+            ],
+            [
+              20,
+              133
+            ],
+            [
+              21,
+              3
+            ]
+          ],
+          "counts_adj": [
+            [
+              11,
+              1
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              16,
+              18
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              18,
+              103
+            ],
+            [
+              20,
+              133
+            ],
+            [
+              21,
+              3
+            ]
+          ],
+          "counts_ext": [
+            [
+              23,
+              1
+            ],
+            [
+              27,
+              1
+            ],
+            [
+              28,
+              18
+            ],
+            [
+              29,
+              1
+            ],
+            [
+              30,
+              103
+            ],
+            [
+              32,
+              133
+            ],
+            [
+              33,
+              3
+            ]
+          ],
+          "counts_raw": [
+            [
+              11,
+              1
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              16,
+              18
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              18,
+              103
+            ],
+            [
+              20,
+              133
+            ],
+            [
+              21,
+              3
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 219,
+            "idx": 4,
+            "l_start_t": 169,
+            "left_anchor": "GCTGGAGAAATTAATCATGCACGG",
+            "left_mode": "anchor",
+            "motifs": "TAx3;TATx3",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 225,
+            "right_anchor": "GCACTTGCAGCTTGAGCCGCAGCC",
+            "right_mode": "anchor",
+            "span": 20,
+            "start": 199,
+            "unit": 2
+          }
+        }
+      ],
+      "template_len": 431,
+      "vec_counts": [
+        {
+          "count": 1,
+          "vec": [
+            5,
+            9,
+            6,
+            9,
+            15
+          ]
+        },
+        {
+          "count": 13,
+          "vec": [
+            5,
+            9,
+            6,
+            9,
+            16
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            5,
+            10,
+            6,
+            9,
+            11
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            5,
+            16,
+            3,
+            4,
+            16
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            5,
+            16,
+            3,
+            4,
+            17
+          ]
+        },
+        {
+          "count": 99,
+          "vec": [
+            5,
+            16,
+            3,
+            4,
+            18
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            6,
+            12,
+            9,
+            9,
+            16
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            6,
+            12,
+            9,
+            9,
+            18
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            6,
+            12,
+            9,
+            9,
+            20
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            6,
+            12,
+            9,
+            9,
+            21
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            6,
+            16,
+            9,
+            9,
+            18
+          ]
+        },
+        {
+          "count": 125,
+          "vec": [
+            6,
+            16,
+            9,
+            9,
+            20
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            6,
+            16,
+            9,
+            9,
+            21
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            6,
+            16,
+            9,
+            11,
+            20
+          ]
+        },
+        {
+          "count": 3,
+          "vec": [
+            6,
+            16,
+            10,
+            9,
+            20
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            6,
+            17,
+            9,
+            9,
+            20
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            6,
+            20,
+            10,
+            9,
+            20
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            6,
+            24,
+            9,
+            9,
+            16
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        18,
+        42
+      ],
+      "genotype": "18/42",
+      "n_reads": 380,
+      "n_regions": 2,
+      "phase_support": 380,
+      "region_summary": "R0:1/8:het:unit=AC;R1:17/34:het:unit=AG",
+      "template_len": 187,
+      "zygosity": "het"
+    },
+    "name": "real_S03__PM11F",
+    "rec": {
+      "barcode": "S03",
+      "n_reads": 380,
+      "primer": "PM11F",
+      "raw_len_counts": [
+        [
+          165,
+          4
+        ],
+        [
+          167,
+          94
+        ],
+        [
+          179,
+          4
+        ],
+        [
+          181,
+          10
+        ],
+        [
+          183,
+          51
+        ],
+        [
+          185,
+          147
+        ],
+        [
+          186,
+          2
+        ],
+        [
+          187,
+          52
+        ],
+        [
+          188,
+          1
+        ],
+        [
+          189,
+          12
+        ],
+        [
+          191,
+          1
+        ],
+        [
+          195,
+          1
+        ],
+        [
+          201,
+          1
+        ]
+      ],
+      "regions": [
+        {
+          "counts": [
+            [
+              1,
+              98
+            ],
+            [
+              8,
+              280
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "counts_adj": [
+            [
+              1,
+              98
+            ],
+            [
+              8,
+              280
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "counts_ext": [
+            [
+              13,
+              98
+            ],
+            [
+              20,
+              280
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              22,
+              1
+            ]
+          ],
+          "counts_raw": [
+            [
+              1,
+              98
+            ],
+            [
+              8,
+              280
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 4,
+          "n_missing": 0,
+          "spec": {
+            "end": 37,
+            "idx": 0,
+            "l_start_t": 0,
+            "left_anchor": "TCTCAGCTCCTGCTTATTGCTTT",
+            "left_mode": "anchor",
+            "motifs": "ACx4",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 43,
+            "right_anchor": "GACTCATGACTCATGAC",
+            "right_mode": "anchor",
+            "span": 8,
+            "start": 29,
+            "unit": 2
+          }
+        },
+        {
+          "counts": [
+            [
+              15,
+              4
+            ],
+            [
+              17,
+              94
+            ],
+            [
+              28,
+              4
+            ],
+            [
+              30,
+              9
+            ],
+            [
+              31,
+              1
+            ],
+            [
+              32,
+              51
+            ],
+            [
+              34,
+              148
+            ],
+            [
+              35,
+              2
+            ],
+            [
+              36,
+              52
+            ],
+            [
+              38,
+              12
+            ],
+            [
+              40,
+              1
+            ],
+            [
+              44,
+              1
+            ],
+            [
+              50,
+              1
+            ]
+          ],
+          "counts_adj": [
+            [
+              15,
+              4
+            ],
+            [
+              17,
+              94
+            ],
+            [
+              28,
+              4
+            ],
+            [
+              30,
+              9
+            ],
+            [
+              31,
+              1
+            ],
+            [
+              32,
+              51
+            ],
+            [
+              34,
+              148
+            ],
+            [
+              35,
+              2
+            ],
+            [
+              36,
+              52
+            ],
+            [
+              38,
+              12
+            ],
+            [
+              40,
+              1
+            ],
+            [
+              44,
+              1
+            ],
+            [
+              50,
+              1
+            ]
+          ],
+          "counts_ext": [
+            [
+              27,
+              4
+            ],
+            [
+              29,
+              94
+            ],
+            [
+              40,
+              4
+            ],
+            [
+              42,
+              9
+            ],
+            [
+              43,
+              1
+            ],
+            [
+              44,
+              51
+            ],
+            [
+              46,
+              148
+            ],
+            [
+              47,
+              2
+            ],
+            [
+              48,
+              52
+            ],
+            [
+              50,
+              12
+            ],
+            [
+              52,
+              1
+            ],
+            [
+              56,
+              1
+            ],
+            [
+              62,
+              1
+            ]
+          ],
+          "counts_raw": [
+            [
+              15,
+              4
+            ],
+            [
+              17,
+              94
+            ],
+            [
+              28,
+              4
+            ],
+            [
+              30,
+              9
+            ],
+            [
+              31,
+              1
+            ],
+            [
+              32,
+              51
+            ],
+            [
+              34,
+              148
+            ],
+            [
+              35,
+              2
+            ],
+            [
+              36,
+              52
+            ],
+            [
+              38,
+              12
+            ],
+            [
+              40,
+              1
+            ],
+            [
+              44,
+              1
+            ],
+            [
+              50,
+              1
+            ]
+          ],
+          "k_left": 4,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 96,
+            "idx": 1,
+            "l_start_t": 37,
+            "left_anchor": "ATTCATGACTCATGACT",
+            "left_mode": "anchor",
+            "motifs": "AGx18",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 102,
+            "right_anchor": "TTGATAGCTAGGTTCAAGTAGTGC",
+            "right_mode": "anchor",
+            "span": 36,
+            "start": 60,
+            "unit": 2
+          }
+        }
+      ],
+      "template_len": 187,
+      "vec_counts": [
+        {
+          "count": 4,
+          "vec": [
+            1,
+            15
+          ]
+        },
+        {
+          "count": 94,
+          "vec": [
+            1,
+            17
+          ]
+        },
+        {
+          "count": 4,
+          "vec": [
+            8,
+            28
+          ]
+        },
+        {
+          "count": 9,
+          "vec": [
+            8,
+            30
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            8,
+            31
+          ]
+        },
+        {
+          "count": 51,
+          "vec": [
+            8,
+            32
+          ]
+        },
+        {
+          "count": 147,
+          "vec": [
+            8,
+            34
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            8,
+            35
+          ]
+        },
+        {
+          "count": 51,
+          "vec": [
+            8,
+            36
+          ]
+        },
+        {
+          "count": 12,
+          "vec": [
+            8,
+            38
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            8,
+            40
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            8,
+            44
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            8,
+            50
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            9,
+            36
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            10,
+            34
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        20
+      ],
+      "genotype": "20",
+      "n_reads": 327,
+      "n_regions": 2,
+      "phase_support": 317,
+      "region_summary": "R0:12/16:het:unit=GCC;R1:4/8:het:unit=AT",
+      "template_len": 250,
+      "zygosity": "hom"
+    },
+    "name": "real_S03__PM26F",
+    "rec": {
+      "barcode": "S03",
+      "n_reads": 327,
+      "primer": "PM26F",
+      "raw_len_counts": [
+        [
+          200,
+          1
+        ],
+        [
+          231,
+          1
+        ],
+        [
+          234,
+          1
+        ],
+        [
+          235,
+          79
+        ],
+        [
+          236,
+          2
+        ],
+        [
+          247,
+          3
+        ],
+        [
+          248,
+          6
+        ],
+        [
+          249,
+          7
+        ],
+        [
+          250,
+          222
+        ],
+        [
+          251,
+          2
+        ],
+        [
+          255,
+          1
+        ],
+        [
+          257,
+          2
+        ]
+      ],
+      "regions": [
+        {
+          "counts": [
+            [
+              6,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              12,
+              236
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              16,
+              81
+            ]
+          ],
+          "counts_adj": [
+            [
+              6,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              12,
+              236
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              16,
+              81
+            ]
+          ],
+          "counts_ext": [
+            [
+              18,
+              2
+            ],
+            [
+              21,
+              2
+            ],
+            [
+              22,
+              1
+            ],
+            [
+              24,
+              236
+            ],
+            [
+              25,
+              2
+            ],
+            [
+              28,
+              81
+            ]
+          ],
+          "counts_raw": [
+            [
+              6,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              12,
+              236
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              16,
+              81
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 3,
+          "spec": {
+            "end": 153,
+            "idx": 0,
+            "l_start_t": 111,
+            "left_anchor": "ACAGCAAGGTACTGTGGCTCAGCA",
+            "left_mode": "anchor",
+            "motifs": "GCCx4",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 159,
+            "right_anchor": "CCGCAGCCGTACGCTTGAAGCAAC",
+            "right_mode": "anchor",
+            "span": 12,
+            "start": 141,
+            "unit": 3
+          }
+        },
+        {
+          "counts": [
+            [
+              4,
+              82
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              234
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              26,
+              2
+            ]
+          ],
+          "counts_adj": [
+            [
+              4,
+              82
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              234
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              26,
+              2
+            ]
+          ],
+          "counts_ext": [
+            [
+              16,
+              82
+            ],
+            [
+              17,
+              2
+            ],
+            [
+              18,
+              4
+            ],
+            [
+              19,
+              1
+            ],
+            [
+              20,
+              234
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              38,
+              2
+            ]
+          ],
+          "counts_raw": [
+            [
+              4,
+              82
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              234
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              26,
+              2
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 1,
+          "spec": {
+            "end": 196,
+            "idx": 1,
+            "l_start_t": 158,
+            "left_anchor": "ACCGCAGCCGTACGCTTGAAGCAA",
+            "left_mode": "anchor",
+            "motifs": "ATx4",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 202,
+            "right_anchor": "ATTACACTAGAATCACGGAGCGAC",
+            "right_mode": "anchor",
+            "span": 8,
+            "start": 188,
+            "unit": 2
+          }
+        }
+      ],
+      "template_len": 250,
+      "vec_counts": [
+        {
+          "count": 1,
+          "vec": [
+            6,
+            4
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            6,
+            5
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            9,
+            8
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            10,
+            8
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            12,
+            5
+          ]
+        },
+        {
+          "count": 4,
+          "vec": [
+            12,
+            6
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            12,
+            7
+          ]
+        },
+        {
+          "count": 230,
+          "vec": [
+            12,
+            8
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            13,
+            8
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            13,
+            12
+          ]
+        },
+        {
+          "count": 81,
+          "vec": [
+            16,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        45,
+        60
+      ],
+      "genotype": "45/60",
+      "n_reads": 271,
+      "n_regions": 5,
+      "phase_support": 193,
+      "region_summary": "R0:5/6:het:unit=GC;R1:9/16:het:unit=TGTT;R2:6/9:het:unit=AAG;R3:9:hom:unit=AAG;R4:16/20:het:unit=TA,TAT",
+      "template_len": 431,
+      "zygosity": "het"
+    },
+    "name": "real_S04__PM07F",
+    "rec": {
+      "barcode": "S04",
+      "n_reads": 271,
+      "primer": "PM07F",
+      "raw_len_counts": [
+        [
+          393,
+          1
+        ],
+        [
+          408,
+          2
+        ],
+        [
+          410,
+          5
+        ],
+        [
+          411,
+          2
+        ],
+        [
+          412,
+          114
+        ],
+        [
+          413,
+          9
+        ],
+        [
+          418,
+          1
+        ],
+        [
+          419,
+          1
+        ],
+        [
+          420,
+          10
+        ],
+        [
+          421,
+          2
+        ],
+        [
+          422,
+          50
+        ],
+        [
+          423,
+          1
+        ],
+        [
+          427,
+          1
+        ],
+        [
+          429,
+          1
+        ],
+        [
+          430,
+          5
+        ],
+        [
+          431,
+          65
+        ],
+        [
+          432,
+          1
+        ]
+      ],
+      "regions": [
+        {
+          "counts": [
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              130
+            ],
+            [
+              6,
+              138
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "counts_adj": [
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              130
+            ],
+            [
+              6,
+              138
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "counts_ext": [
+            [
+              16,
+              2
+            ],
+            [
+              17,
+              130
+            ],
+            [
+              18,
+              138
+            ],
+            [
+              19,
+              1
+            ]
+          ],
+          "counts_raw": [
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              130
+            ],
+            [
+              6,
+              138
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 50,
+            "idx": 0,
+            "l_start_t": 14,
+            "left_anchor": "GGTCAGGGTACTTCTTGCTGAAAA",
+            "left_mode": "anchor",
+            "motifs": "GCx3",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 56,
+            "right_anchor": "ATTGAACTACTCGATCCAAAGTAA",
+            "right_mode": "anchor",
+            "span": 6,
+            "start": 44,
+            "unit": 2
+          }
+        },
+        {
+          "counts": [
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              126
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              64
+            ],
+            [
+              16,
+              78
+            ]
+          ],
+          "counts_adj": [
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              126
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              64
+            ],
+            [
+              16,
+              78
+            ]
+          ],
+          "counts_ext": [
+            [
+              20,
+              2
+            ],
+            [
+              21,
+              126
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              64
+            ],
+            [
+              28,
+              78
+            ]
+          ],
+          "counts_raw": [
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              126
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              64
+            ],
+            [
+              16,
+              78
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 4,
+          "n_missing": 0,
+          "spec": {
+            "end": 109,
+            "idx": 1,
+            "l_start_t": 63,
+            "left_anchor": "TACTCGATCCAAAGTAACTTTGTT",
+            "left_mode": "anchor",
+            "motifs": "TGTTx4",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 115,
+            "right_anchor": "TGGAAAAAAATAAATA",
+            "right_mode": "anchor",
+            "span": 16,
+            "start": 93,
+            "unit": 4
+          }
+        },
+        {
+          "counts": [
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              126
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              137
+            ]
+          ],
+          "counts_adj": [
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              126
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              137
+            ]
+          ],
+          "counts_ext": [
+            [
+              15,
+              7
+            ],
+            [
+              18,
+              126
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              21,
+              137
+            ]
+          ],
+          "counts_raw": [
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              126
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              137
+            ]
+          ],
+          "k_left": 4,
+          "k_right": 4,
+          "n_missing": 0,
+          "spec": {
+            "end": 140,
+            "idx": 2,
+            "l_start_t": 109,
+            "left_anchor": "TTGCAATGGAAAAAAA",
+            "left_mode": "anchor",
+            "motifs": "AAGx3",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 146,
+            "right_anchor": "TAACTAGACAAGAC",
+            "right_mode": "anchor",
+            "span": 9,
+            "start": 131,
+            "unit": 3
+          }
+        },
+        {
+          "counts": [
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              265
+            ]
+          ],
+          "counts_adj": [
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              265
+            ]
+          ],
+          "counts_ext": [
+            [
+              16,
+              5
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              21,
+              265
+            ]
+          ],
+          "counts_raw": [
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              265
+            ]
+          ],
+          "k_left": 4,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 169,
+            "idx": 3,
+            "l_start_t": 140,
+            "left_anchor": "GGAAATTAACTAGA",
+            "left_mode": "anchor",
+            "motifs": "AAGx3",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 175,
+            "right_anchor": "GAAATTAATCATGCACGGTGCACT",
+            "right_mode": "anchor",
+            "span": 9,
+            "start": 160,
+            "unit": 3
+          }
+        },
+        {
+          "counts": [
+            [
+              0,
+              1
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              16,
+              125
+            ],
+            [
+              17,
+              4
+            ],
+            [
+              18,
+              60
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              20,
+              68
+            ],
+            [
+              21,
+              1
+            ]
+          ],
+          "counts_adj": [
+            [
+              0,
+              1
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              16,
+              125
+            ],
+            [
+              17,
+              4
+            ],
+            [
+              18,
+              60
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              20,
+              68
+            ],
+            [
+              21,
+              1
+            ]
+          ],
+          "counts_ext": [
+            [
+              10,
+              1
+            ],
+            [
+              26,
+              5
+            ],
+            [
+              27,
+              3
+            ],
+            [
+              28,
+              125
+            ],
+            [
+              29,
+              4
+            ],
+            [
+              30,
+              60
+            ],
+            [
+              31,
+              4
+            ],
+            [
+              32,
+              68
+            ],
+            [
+              33,
+              1
+            ]
+          ],
+          "counts_raw": [
+            [
+              -2,
+              1
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              16,
+              125
+            ],
+            [
+              17,
+              4
+            ],
+            [
+              18,
+              60
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              20,
+              68
+            ],
+            [
+              21,
+              1
+            ]
+          ],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 219,
+            "idx": 4,
+            "l_start_t": 169,
+            "left_anchor": "GCTGGAGAAATTAATCATGCACGG",
+            "left_mode": "anchor",
+            "motifs": "TAx3;TATx3",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 225,
+            "right_anchor": "GCACTTGCAGCTTGAGCCGCAGCC",
+            "right_mode": "anchor",
+            "span": 20,
+            "start": 199,
+            "unit": 2
+          }
+        }
+      ],
+      "template_len": 431,
+      "vec_counts": [
+        {
+          "count": 1,
+          "vec": [
+            4,
+            9,
+            3,
+            9,
+            16
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            4,
+            9,
+            6,
+            9,
+            15
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            5,
+            8,
+            6,
+            9,
+            16
+          ]
+        },
+        {
+          "count": 5,
+          "vec": [
+            5,
+            9,
+            6,
+            9,
+            14
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            5,
+            9,
+            6,
+            9,
+            15
+          ]
+        },
+        {
+          "count": 116,
+          "vec": [
+            5,
+            9,
+            6,
+            9,
+            16
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            5,
+            9,
+            6,
+            9,
+            17
+          ]
+        },
+        {
+          "count": 5,
+          "vec": [
+            5,
+            16,
+            3,
+            4,
+            18
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            6,
+            8,
+            9,
+            9,
+            18
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            6,
+            11,
+            3,
+            9,
+            0
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            6,
+            12,
+            9,
+            8,
+            18
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            6,
+            12,
+            9,
+            9,
+            15
+          ]
+        },
+        {
+          "count": 7,
+          "vec": [
+            6,
+            12,
+            9,
+            9,
+            16
+          ]
+        },
+        {
+          "count": 2,
+          "vec": [
+            6,
+            12,
+            9,
+            9,
+            17
+          ]
+        },
+        {
+          "count": 52,
+          "vec": [
+            6,
+            12,
+            9,
+            9,
+            18
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            6,
+            12,
+            9,
+            9,
+            19
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            6,
+            16,
+            8,
+            9,
+            20
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            6,
+            16,
+            9,
+            9,
+            18
+          ]
+        },
+        {
+          "count": 3,
+          "vec": [
+            6,
+            16,
+            9,
+            9,
+            19
+          ]
+        },
+        {
+          "count": 66,
+          "vec": [
+            6,
+            16,
+            9,
+            9,
+            20
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            6,
+            16,
+            9,
+            9,
+            21
+          ]
+        },
+        {
+          "count": 1,
+          "vec": [
+            7,
+            16,
+            9,
+            9,
+            20
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "expected": {
+      "alleles": null,
+      "genotype": ".",
+      "n_reads": 0,
+      "n_regions": 0,
+      "phase_support": 0,
+      "region_summary": "NO_SSR(whole):.",
+      "template_len": 0,
+      "zygosity": "no_call"
+    },
+    "name": "real_S01__PM02F",
+    "rec": {
+      "barcode": "S01",
+      "n_reads": 0,
+      "primer": "PM02F",
+      "raw_len_counts": [],
+      "regions": [],
+      "template_len": 0,
+      "vec_counts": []
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        397
+      ],
+      "genotype": "397",
+      "n_reads": 469,
+      "n_regions": 0,
+      "phase_support": 0,
+      "region_summary": "NO_SSR(whole):397:hom",
+      "template_len": 397,
+      "zygosity": "hom"
+    },
+    "name": "real_S01__PM17F",
+    "rec": {
+      "barcode": "S01",
+      "n_reads": 469,
+      "primer": "PM17F",
+      "raw_len_counts": [
+        [
+          390,
+          1
+        ],
+        [
+          395,
+          1
+        ],
+        [
+          396,
+          10
+        ],
+        [
+          397,
+          445
+        ],
+        [
+          398,
+          9
+        ],
+        [
+          400,
+          1
+        ],
+        [
+          411,
+          1
+        ],
+        [
+          412,
+          1
+        ]
+      ],
+      "regions": [],
+      "template_len": 397,
+      "vec_counts": []
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        396
+      ],
+      "genotype": "396",
+      "n_reads": 333,
+      "n_regions": 0,
+      "phase_support": 0,
+      "region_summary": "NO_SSR(whole):396:hom",
+      "template_len": 396,
+      "zygosity": "hom"
+    },
+    "name": "real_S05__PM17F",
+    "rec": {
+      "barcode": "S05",
+      "n_reads": 333,
+      "primer": "PM17F",
+      "raw_len_counts": [
+        [
+          393,
+          1
+        ],
+        [
+          395,
+          10
+        ],
+        [
+          396,
+          312
+        ],
+        [
+          397,
+          9
+        ],
+        [
+          398,
+          1
+        ]
+      ],
+      "regions": [],
+      "template_len": 396,
+      "vec_counts": []
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        397
+      ],
+      "genotype": "397",
+      "n_reads": 496,
+      "n_regions": 0,
+      "phase_support": 0,
+      "region_summary": "NO_SSR(whole):397:hom",
+      "template_len": 397,
+      "zygosity": "hom"
+    },
+    "name": "real_S06__PM17F",
+    "rec": {
+      "barcode": "S06",
+      "n_reads": 496,
+      "primer": "PM17F",
+      "raw_len_counts": [
+        [
+          395,
+          1
+        ],
+        [
+          396,
+          6
+        ],
+        [
+          397,
+          476
+        ],
+        [
+          398,
+          8
+        ],
+        [
+          399,
+          1
+        ],
+        [
+          411,
+          1
+        ],
+        [
+          412,
+          2
+        ],
+        [
+          417,
+          1
+        ]
+      ],
+      "regions": [],
+      "template_len": 397,
+      "vec_counts": []
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        31,
+        35
+      ],
+      "genotype": "31/35",
+      "n_reads": 209,
+      "n_regions": 2,
+      "phase_support": 0,
+      "region_summary": "R0:16/20:het:unit=AC;R1:15:hom:unit=ATG",
+      "template_len": 121,
+      "zygosity": "het"
+    },
+    "name": "synthetic_two_region_hom",
+    "rec": {
+      "barcode": "SYN_A",
+      "n_reads": 209,
+      "primer": "P",
+      "raw_len_counts": [],
+      "regions": [
+        {
+          "counts": [
+            [
+              16,
+              60
+            ],
+            [
+              20,
+              55
+            ]
+          ],
+          "counts_adj": [
+            [
+              16,
+              60
+            ],
+            [
+              20,
+              55
+            ]
+          ],
+          "counts_ext": [],
+          "counts_raw": [],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 53,
+            "idx": 0,
+            "l_start_t": 7,
+            "left_anchor": "AAGCTTGCAGTCATGCAGGTACCA",
+            "left_mode": "anchor",
+            "motifs": "ACx8",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 59,
+            "right_anchor": "GGTTAACCGGTTGGACCA",
+            "right_mode": "anchor",
+            "span": 16,
+            "start": 37,
+            "unit": 2
+          }
+        },
+        {
+          "counts": [
+            [
+              15,
+              90
+            ],
+            [
+              18,
+              4
+            ]
+          ],
+          "counts_adj": [
+            [
+              15,
+              90
+            ],
+            [
+              18,
+              4
+            ]
+          ],
+          "counts_ext": [],
+          "counts_raw": [],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 92,
+            "idx": 1,
+            "l_start_t": 53,
+            "left_anchor": "TTGACCGGTTAACCGGTT",
+            "left_mode": "anchor",
+            "motifs": "ATGx5",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 98,
+            "right_anchor": "CGATCGATCGTACGATCGATCGA",
+            "right_mode": "anchor",
+            "span": 15,
+            "start": 77,
+            "unit": 3
+          }
+        }
+      ],
+      "template_len": 121,
+      "vec_counts": []
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        31,
+        36
+      ],
+      "genotype": "31/36",
+      "n_reads": 205,
+      "n_regions": 2,
+      "phase_support": 89,
+      "region_summary": "R0:16/18:het:unit=AC;R1:15/18:het:unit=ATG",
+      "template_len": 121,
+      "zygosity": "het"
+    },
+    "name": "synthetic_phased_het",
+    "rec": {
+      "barcode": "SYN_B",
+      "n_reads": 205,
+      "primer": "P",
+      "raw_len_counts": [],
+      "regions": [
+        {
+          "counts": [
+            [
+              16,
+              55
+            ],
+            [
+              18,
+              50
+            ]
+          ],
+          "counts_adj": [
+            [
+              16,
+              55
+            ],
+            [
+              18,
+              50
+            ]
+          ],
+          "counts_ext": [],
+          "counts_raw": [],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 53,
+            "idx": 0,
+            "l_start_t": 7,
+            "left_anchor": "AAGCTTGCAGTCATGCAGGTACCA",
+            "left_mode": "anchor",
+            "motifs": "ACx8",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 59,
+            "right_anchor": "GGTTAACCGGTTGGACCA",
+            "right_mode": "anchor",
+            "span": 16,
+            "start": 37,
+            "unit": 2
+          }
+        },
+        {
+          "counts": [
+            [
+              15,
+              52
+            ],
+            [
+              18,
+              48
+            ]
+          ],
+          "counts_adj": [
+            [
+              15,
+              52
+            ],
+            [
+              18,
+              48
+            ]
+          ],
+          "counts_ext": [],
+          "counts_raw": [],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 92,
+            "idx": 1,
+            "l_start_t": 53,
+            "left_anchor": "TTGACCGGTTAACCGGTT",
+            "left_mode": "anchor",
+            "motifs": "ATGx5",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 98,
+            "right_anchor": "CGATCGATCGTACGATCGATCGA",
+            "right_mode": "anchor",
+            "span": 15,
+            "start": 77,
+            "unit": 3
+          }
+        }
+      ],
+      "template_len": 121,
+      "vec_counts": [
+        {
+          "count": 45,
+          "vec": [
+            16,
+            15
+          ]
+        },
+        {
+          "count": 6,
+          "vec": [
+            16,
+            18
+          ]
+        },
+        {
+          "count": 5,
+          "vec": [
+            18,
+            15
+          ]
+        },
+        {
+          "count": 44,
+          "vec": [
+            18,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        15
+      ],
+      "genotype": "15",
+      "n_reads": 94,
+      "n_regions": 2,
+      "phase_support": 0,
+      "region_summary": "R1:15:hom:unit=ATG",
+      "template_len": 121,
+      "zygosity": "hom"
+    },
+    "name": "synthetic_empty_region",
+    "rec": {
+      "barcode": "SYN_C",
+      "n_reads": 94,
+      "primer": "P",
+      "raw_len_counts": [],
+      "regions": [
+        {
+          "counts": [],
+          "counts_adj": [],
+          "counts_ext": [],
+          "counts_raw": [],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 53,
+            "idx": 0,
+            "l_start_t": 7,
+            "left_anchor": "AAGCTTGCAGTCATGCAGGTACCA",
+            "left_mode": "anchor",
+            "motifs": "ACx8",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 59,
+            "right_anchor": "GGTTAACCGGTTGGACCA",
+            "right_mode": "anchor",
+            "span": 16,
+            "start": 37,
+            "unit": 2
+          }
+        },
+        {
+          "counts": [
+            [
+              15,
+              90
+            ],
+            [
+              18,
+              4
+            ]
+          ],
+          "counts_adj": [
+            [
+              15,
+              90
+            ],
+            [
+              18,
+              4
+            ]
+          ],
+          "counts_ext": [],
+          "counts_raw": [],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 92,
+            "idx": 1,
+            "l_start_t": 53,
+            "left_anchor": "TTGACCGGTTAACCGGTT",
+            "left_mode": "anchor",
+            "motifs": "ATGx5",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 98,
+            "right_anchor": "CGATCGATCGTACGATCGATCGA",
+            "right_mode": "anchor",
+            "span": 15,
+            "start": 77,
+            "unit": 3
+          }
+        }
+      ],
+      "template_len": 121,
+      "vec_counts": []
+    }
+  },
+  {
+    "expected": {
+      "alleles": null,
+      "genotype": ".",
+      "n_reads": 0,
+      "n_regions": 2,
+      "phase_support": 0,
+      "region_summary": "",
+      "template_len": 121,
+      "zygosity": "no_call"
+    },
+    "name": "synthetic_all_regions_empty",
+    "rec": {
+      "barcode": "SYN_D",
+      "n_reads": 0,
+      "primer": "P",
+      "raw_len_counts": [],
+      "regions": [
+        {
+          "counts": [],
+          "counts_adj": [],
+          "counts_ext": [],
+          "counts_raw": [],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 53,
+            "idx": 0,
+            "l_start_t": 7,
+            "left_anchor": "AAGCTTGCAGTCATGCAGGTACCA",
+            "left_mode": "anchor",
+            "motifs": "ACx8",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 59,
+            "right_anchor": "GGTTAACCGGTTGGACCA",
+            "right_mode": "anchor",
+            "span": 16,
+            "start": 37,
+            "unit": 2
+          }
+        },
+        {
+          "counts": [],
+          "counts_adj": [],
+          "counts_ext": [],
+          "counts_raw": [],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 92,
+            "idx": 1,
+            "l_start_t": 53,
+            "left_anchor": "TTGACCGGTTAACCGGTT",
+            "left_mode": "anchor",
+            "motifs": "ATGx5",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 98,
+            "right_anchor": "CGATCGATCGTACGATCGATCGA",
+            "right_mode": "anchor",
+            "span": 15,
+            "start": 77,
+            "unit": 3
+          }
+        }
+      ],
+      "template_len": 121,
+      "vec_counts": []
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        180
+      ],
+      "genotype": "180",
+      "n_reads": 12,
+      "n_regions": 0,
+      "phase_support": 0,
+      "region_summary": "NO_SSR(whole):180:hom",
+      "template_len": 180,
+      "zygosity": "hom"
+    },
+    "name": "synthetic_no_ssr_hom",
+    "rec": {
+      "barcode": "SYN_E",
+      "n_reads": 12,
+      "primer": "P",
+      "raw_len_counts": [
+        [
+          174,
+          2
+        ],
+        [
+          180,
+          6
+        ],
+        [
+          182,
+          4
+        ]
+      ],
+      "regions": [],
+      "template_len": 180,
+      "vec_counts": []
+    }
+  },
+  {
+    "expected": {
+      "alleles": null,
+      "genotype": ".",
+      "n_reads": 0,
+      "n_regions": 0,
+      "phase_support": 0,
+      "region_summary": "NO_SSR(whole):.",
+      "template_len": 0,
+      "zygosity": "no_call"
+    },
+    "name": "synthetic_no_ssr_empty",
+    "rec": {
+      "barcode": "SYN_F",
+      "n_reads": 0,
+      "primer": "P",
+      "raw_len_counts": [],
+      "regions": [],
+      "template_len": 0,
+      "vec_counts": []
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        180,
+        186
+      ],
+      "genotype": "180/186",
+      "n_reads": 100,
+      "n_regions": 0,
+      "phase_support": 0,
+      "region_summary": "NO_SSR(whole):180/186:het",
+      "template_len": 180,
+      "zygosity": "het"
+    },
+    "name": "synthetic_no_ssr_het",
+    "rec": {
+      "barcode": "SYN_G",
+      "n_reads": 100,
+      "primer": "P",
+      "raw_len_counts": [
+        [
+          180,
+          50
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          185,
+          1
+        ],
+        [
+          186,
+          45
+        ]
+      ],
+      "regions": [],
+      "template_len": 180,
+      "vec_counts": []
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        31,
+        36
+      ],
+      "genotype": "31/36",
+      "n_reads": 205,
+      "n_regions": 2,
+      "phase_support": 70,
+      "region_summary": "R0:16/18:het:unit=AC;R1:15/18:het:unit=ATG",
+      "template_len": 121,
+      "zygosity": "het"
+    },
+    "name": "synthetic_phased_equal_sum",
+    "rec": {
+      "barcode": "SYN_H",
+      "n_reads": 205,
+      "primer": "P",
+      "raw_len_counts": [],
+      "regions": [
+        {
+          "counts": [
+            [
+              16,
+              55
+            ],
+            [
+              18,
+              50
+            ]
+          ],
+          "counts_adj": [
+            [
+              16,
+              55
+            ],
+            [
+              18,
+              50
+            ]
+          ],
+          "counts_ext": [],
+          "counts_raw": [],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 53,
+            "idx": 0,
+            "l_start_t": 7,
+            "left_anchor": "AAGCTTGCAGTCATGCAGGTACCA",
+            "left_mode": "anchor",
+            "motifs": "ACx8",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 59,
+            "right_anchor": "GGTTAACCGGTTGGACCA",
+            "right_mode": "anchor",
+            "span": 16,
+            "start": 37,
+            "unit": 2
+          }
+        },
+        {
+          "counts": [
+            [
+              15,
+              52
+            ],
+            [
+              18,
+              48
+            ]
+          ],
+          "counts_adj": [
+            [
+              15,
+              52
+            ],
+            [
+              18,
+              48
+            ]
+          ],
+          "counts_ext": [],
+          "counts_raw": [],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 92,
+            "idx": 1,
+            "l_start_t": 53,
+            "left_anchor": "TTGACCGGTTAACCGGTT",
+            "left_mode": "anchor",
+            "motifs": "ATGx5",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 98,
+            "right_anchor": "CGATCGATCGTACGATCGATCGA",
+            "right_mode": "anchor",
+            "span": 15,
+            "start": 77,
+            "unit": 3
+          }
+        }
+      ],
+      "template_len": 121,
+      "vec_counts": [
+        {
+          "count": 40,
+          "vec": [
+            16,
+            15
+          ]
+        },
+        {
+          "count": 20,
+          "vec": [
+            16,
+            18
+          ]
+        },
+        {
+          "count": 10,
+          "vec": [
+            18,
+            15
+          ]
+        },
+        {
+          "count": 30,
+          "vec": [
+            18,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "expected": {
+      "alleles": [
+        16,
+        18
+      ],
+      "genotype": "16/18",
+      "n_reads": 105,
+      "n_regions": 2,
+      "phase_support": 0,
+      "region_summary": "R0:16/18:het:unit=AC",
+      "template_len": 121,
+      "zygosity": "het"
+    },
+    "name": "synthetic_called_plus_nocall",
+    "rec": {
+      "barcode": "SYN_I",
+      "n_reads": 105,
+      "primer": "P",
+      "raw_len_counts": [],
+      "regions": [
+        {
+          "counts": [
+            [
+              16,
+              55
+            ],
+            [
+              18,
+              50
+            ]
+          ],
+          "counts_adj": [
+            [
+              16,
+              55
+            ],
+            [
+              18,
+              50
+            ]
+          ],
+          "counts_ext": [],
+          "counts_raw": [],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 53,
+            "idx": 0,
+            "l_start_t": 7,
+            "left_anchor": "AAGCTTGCAGTCATGCAGGTACCA",
+            "left_mode": "anchor",
+            "motifs": "ACx8",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 59,
+            "right_anchor": "GGTTAACCGGTTGGACCA",
+            "right_mode": "anchor",
+            "span": 16,
+            "start": 37,
+            "unit": 2
+          }
+        },
+        {
+          "counts": [],
+          "counts_adj": [],
+          "counts_ext": [],
+          "counts_raw": [],
+          "k_left": 6,
+          "k_right": 6,
+          "n_missing": 0,
+          "spec": {
+            "end": 92,
+            "idx": 1,
+            "l_start_t": 53,
+            "left_anchor": "TTGACCGGTTAACCGGTT",
+            "left_mode": "anchor",
+            "motifs": "ATGx5",
+            "pad_l": 6,
+            "pad_r": 6,
+            "r_start_t": 98,
+            "right_anchor": "CGATCGATCGTACGATCGATCGA",
+            "right_mode": "anchor",
+            "span": 15,
+            "start": 77,
+            "unit": 3
+          }
+        }
+      ],
+      "template_len": 121,
+      "vec_counts": []
+    }
+  }
+]

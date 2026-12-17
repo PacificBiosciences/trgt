@@ -1,0 +1,22 @@
+sample	primer	genotype	zygosity	coordinate	n_reads	n_regions	template_len	phase_support	region_summary
+S01	PM01F	79	hom	ssr_region	334	4	368	0	R0:12:hom:unit=TCTG;R1:52:hom:unit=TC;R2:9:hom:unit=AAG;R3:6:hom:unit=AG
+S01	PM02F	.	no_call	ssr_region	0	0	0	0	NO_SSR(whole):.
+S01	PM17F	397	hom	ssr_region	469	0	397	0	NO_SSR(whole):397:hom
+S02	PM28F	21/27	het	ssr_region	61	2	181	61	R0:12/18:het:unit=CTG;R1:9:hom:unit=TTG
+S03	PM03F	37/55	het	ssr_region	199	2	283	194	R0:34/46:het:unit=TC;R1:3/9:het:unit=GCT
+S03	PM07F	46/60	het	ssr_region	260	5	431	235	R0:5/6:het:unit=GC;R1:16:hom:unit=TGTT;R2:3/9:het:unit=AAG;R3:4/9:het:unit=AAG;R4:18/20:het:unit=TA,TAT
+S03	PM11F	18/42	het	ssr_region	380	2	187	380	R0:1/8:het:unit=AC;R1:17/34:het:unit=AG
+S03	PM26F	20	hom	ssr_region	327	2	250	317	R0:12/16:het:unit=GCC;R1:4/8:het:unit=AT
+S04	PM07F	45/60	het	ssr_region	271	5	431	193	R0:5/6:het:unit=GC;R1:9/16:het:unit=TGTT;R2:6/9:het:unit=AAG;R3:9:hom:unit=AAG;R4:16/20:het:unit=TA,TAT
+S05	PM17F	396	hom	ssr_region	333	0	396	0	NO_SSR(whole):396:hom
+S06	PM17F	397	hom	ssr_region	496	0	397	0	NO_SSR(whole):397:hom
+S17	PM25F	47/55	het	ssr_region	80	3	176	80	R0:30/38:het:unit=CT,TC,AC;R1:8:hom:unit=TA;R2:9:hom:unit=CAG
+SYN_A	P	31/35	het	ssr_region	209	2	121	0	R0:16/20:het:unit=AC;R1:15:hom:unit=ATG
+SYN_B	P	31/36	het	ssr_region	205	2	121	89	R0:16/18:het:unit=AC;R1:15/18:het:unit=ATG
+SYN_C	P	15	hom	ssr_region	94	2	121	0	R1:15:hom:unit=ATG
+SYN_D	P	.	no_call	ssr_region	0	2	121	0	
+SYN_E	P	180	hom	ssr_region	12	0	180	0	NO_SSR(whole):180:hom
+SYN_F	P	.	no_call	ssr_region	0	0	0	0	NO_SSR(whole):.
+SYN_G	P	180/186	het	ssr_region	100	0	180	0	NO_SSR(whole):180/186:het
+SYN_H	P	31/36	het	ssr_region	205	2	121	70	R0:16/18:het:unit=AC;R1:15/18:het:unit=ATG
+SYN_I	P	16/18	het	ssr_region	105	2	121	0	R0:16/18:het:unit=AC

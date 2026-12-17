@@ -1,0 +1,2776 @@
+[
+ {
+  "expected": {
+   "n_reads": 29,
+   "raw_len_counts": [
+    [
+     20,
+     1
+    ],
+    [
+     117,
+     2
+    ],
+    [
+     118,
+     4
+    ],
+    [
+     121,
+     15
+    ],
+    [
+     123,
+     3
+    ],
+    [
+     141,
+     2
+    ],
+    [
+     221,
+     2
+    ]
+   ],
+   "regions": [
+    {
+     "counts": [
+      [
+       12,
+       2
+      ],
+      [
+       16,
+       16
+      ],
+      [
+       18,
+       3
+      ],
+      [
+       116,
+       2
+      ]
+     ],
+     "counts_adj": [
+      [
+       12,
+       2
+      ],
+      [
+       16,
+       16
+      ],
+      [
+       18,
+       3
+      ],
+      [
+       116,
+       2
+      ]
+     ],
+     "counts_ext": [
+      [
+       24,
+       2
+      ],
+      [
+       28,
+       16
+      ],
+      [
+       30,
+       3
+      ],
+      [
+       128,
+       2
+      ]
+     ],
+     "counts_raw": [
+      [
+       12,
+       2
+      ],
+      [
+       16,
+       16
+      ],
+      [
+       18,
+       3
+      ],
+      [
+       116,
+       2
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 4,
+     "n_missing": 6,
+     "spec": {
+      "end": 53,
+      "idx": 0,
+      "l_start_t": 7,
+      "left_anchor": "AAGCTTGCAGTCATGCAGGTACCA",
+      "left_mode": "anchor",
+      "motifs": "ACx8",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 59,
+      "right_anchor": "GGTTAACCGGTTGGACCA",
+      "right_mode": "anchor",
+      "span": 16,
+      "start": 37,
+      "unit": 2
+     }
+    },
+    {
+     "counts": [
+      [
+       12,
+       4
+      ],
+      [
+       15,
+       22
+      ]
+     ],
+     "counts_adj": [
+      [
+       12,
+       4
+      ],
+      [
+       15,
+       22
+      ]
+     ],
+     "counts_ext": [
+      [
+       24,
+       4
+      ],
+      [
+       27,
+       22
+      ]
+     ],
+     "counts_raw": [
+      [
+       12,
+       4
+      ],
+      [
+       15,
+       22
+      ]
+     ],
+     "k_left": 4,
+     "k_right": 6,
+     "n_missing": 3,
+     "spec": {
+      "end": 92,
+      "idx": 1,
+      "l_start_t": 53,
+      "left_anchor": "TTGACCGGTTAACCGGTT",
+      "left_mode": "anchor",
+      "motifs": "ATGx5",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 98,
+      "right_anchor": "CGATCGATCGTACGATCGATCGA",
+      "right_mode": "anchor",
+      "span": 15,
+      "start": 77,
+      "unit": 3
+     }
+    }
+   ],
+   "template_len": 121,
+   "vec_counts": [
+    {
+     "count": 2,
+     "vec": [
+      12,
+      15
+     ]
+    },
+    {
+     "count": 4,
+     "vec": [
+      16,
+      12
+     ]
+    },
+    {
+     "count": 12,
+     "vec": [
+      16,
+      15
+     ]
+    },
+    {
+     "count": 3,
+     "vec": [
+      18,
+      15
+     ]
+    },
+    {
+     "count": 2,
+     "vec": [
+      116,
+      15
+     ]
+    }
+   ]
+  },
+  "hits": [
+   {
+    "end": 53,
+    "motif": "AC",
+    "reps": 8,
+    "start": 37,
+    "unit": 2
+   },
+   {
+    "end": 92,
+    "motif": "ATG",
+    "reps": 5,
+    "start": 77,
+    "unit": 3
+   }
+  ],
+  "name": "synthetic_two_regions",
+  "params": {
+   "anchor_len": 24,
+   "merge_gap": 12,
+   "min_anchor": 8,
+   "min_ssr_len": 6,
+   "pad": 6
+  },
+  "seqs": [
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "GGGGGGGGGGACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGACCCCCCCCCC",
+   "GGGGGGGGGGACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGACCCCCCCCCC",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCGTGTGTGTGTGTGTGTTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCGTGTGTGTGTGTGTGTTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNCACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNCACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNCACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCA"
+  ],
+  "template": "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA"
+ },
+ {
+  "expected": {
+   "n_reads": 12,
+   "raw_len_counts": [
+    [
+     1,
+     2
+    ],
+    [
+     15,
+     5
+    ],
+    [
+     19,
+     3
+    ],
+    [
+     21,
+     2
+    ]
+   ],
+   "regions": [
+    {
+     "counts": [
+      [
+       12,
+       5
+      ],
+      [
+       16,
+       3
+      ],
+      [
+       18,
+       2
+      ]
+     ],
+     "counts_adj": [
+      [
+       12,
+       5
+      ],
+      [
+       16,
+       3
+      ],
+      [
+       18,
+       2
+      ]
+     ],
+     "counts_ext": [
+      [
+       12,
+       5
+      ],
+      [
+       16,
+       3
+      ],
+      [
+       18,
+       2
+      ]
+     ],
+     "counts_raw": [
+      [
+       12,
+       5
+      ],
+      [
+       16,
+       3
+      ],
+      [
+       18,
+       2
+      ]
+     ],
+     "k_left": 0,
+     "k_right": 0,
+     "n_missing": 2,
+     "spec": {
+      "end": 14,
+      "idx": 0,
+      "l_start_t": 0,
+      "left_anchor": "AG",
+      "left_mode": "prefix",
+      "motifs": "ACx6",
+      "pad_l": 0,
+      "pad_r": 0,
+      "r_start_t": 14,
+      "right_anchor": "T",
+      "right_mode": "suffix",
+      "span": 12,
+      "start": 2,
+      "unit": 2
+     }
+    }
+   ],
+   "template_len": 15,
+   "vec_counts": []
+  },
+  "hits": [
+   {
+    "end": 14,
+    "motif": "AC",
+    "reps": 6,
+    "start": 2,
+    "unit": 2
+   }
+  ],
+  "name": "synthetic_prefix_suffix",
+  "params": {
+   "anchor_len": 24,
+   "merge_gap": 12,
+   "min_anchor": 8,
+   "min_ssr_len": 6,
+   "pad": 6
+  },
+  "seqs": [
+   "AGACACACACACACT",
+   "AGACACACACACACT",
+   "AGACACACACACACT",
+   "AGACACACACACACT",
+   "AGACACACACACACT",
+   "AGACACACACACACACACT",
+   "AGACACACACACACACACT",
+   "AGACACACACACACACACT",
+   "AGACACACACACACTGGGGGG",
+   "AGACACACACACACTGGGGGG",
+   "A",
+   "A"
+  ],
+  "template": "AGACACACACACACT"
+ },
+ {
+  "expected": {
+   "n_reads": 1,
+   "raw_len_counts": [
+    [
+     188,
+     1
+    ]
+   ],
+   "regions": [
+    {
+     "counts": [
+      [
+       20,
+       1
+      ]
+     ],
+     "counts_adj": [
+      [
+       20,
+       1
+      ]
+     ],
+     "counts_ext": [
+      [
+       32,
+       1
+      ]
+     ],
+     "counts_raw": [
+      [
+       20,
+       1
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 76,
+      "idx": 0,
+      "l_start_t": 26,
+      "left_anchor": "ATGGTAGACTTTTGACAAAGGGCT",
+      "left_mode": "anchor",
+      "motifs": "TAGx3;GTGx4",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 82,
+      "right_anchor": "TGAAGACATCGTAGTACGTCCGCA",
+      "right_mode": "anchor",
+      "span": 20,
+      "start": 56,
+      "unit": 3
+     }
+    },
+    {
+     "counts": [
+      [
+       6,
+       1
+      ]
+     ],
+     "counts_adj": [
+      [
+       6,
+       1
+      ]
+     ],
+     "counts_ext": [
+      [
+       18,
+       1
+      ]
+     ],
+     "counts_raw": [
+      [
+       6,
+       1
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 113,
+      "idx": 1,
+      "l_start_t": 77,
+      "left_anchor": "CACACTGAAGACATCGTAGTACGT",
+      "left_mode": "anchor",
+      "motifs": "AGx3",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 119,
+      "right_anchor": "CGCGGTAGCTAGGACGAAAGCAA",
+      "right_mode": "anchor",
+      "span": 6,
+      "start": 107,
+      "unit": 2
+     }
+    },
+    {
+     "counts": [
+      [
+       6,
+       1
+      ]
+     ],
+     "counts_adj": [
+      [
+       6,
+       1
+      ]
+     ],
+     "counts_ext": [
+      [
+       18,
+       1
+      ]
+     ],
+     "counts_raw": [
+      [
+       6,
+       1
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 148,
+      "idx": 2,
+      "l_start_t": 113,
+      "left_anchor": "GTCCCTCGCGGTAGCTAGGACGA",
+      "left_mode": "anchor",
+      "motifs": "GCx3",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 154,
+      "right_anchor": "ACTTTATCAGCTGAAATGACGTTG",
+      "right_mode": "anchor",
+      "span": 6,
+      "start": 142,
+      "unit": 2
+     }
+    }
+   ],
+   "template_len": 188,
+   "vec_counts": [
+    {
+     "count": 1,
+     "vec": [
+      20,
+      6,
+      6
+     ]
+    }
+   ]
+  },
+  "hits": [
+   {
+    "end": 65,
+    "motif": "TAG",
+    "reps": 3,
+    "start": 56,
+    "unit": 3
+   },
+   {
+    "end": 76,
+    "motif": "GTG",
+    "reps": 4,
+    "start": 64,
+    "unit": 3
+   },
+   {
+    "end": 113,
+    "motif": "AG",
+    "reps": 3,
+    "start": 107,
+    "unit": 2
+   },
+   {
+    "end": 148,
+    "motif": "GC",
+    "reps": 3,
+    "start": 142,
+    "unit": 2
+   }
+  ],
+  "name": "real_S20__PM37F",
+  "params": {
+   "anchor_len": 24,
+   "merge_gap": 12,
+   "min_anchor": 8,
+   "min_ssr_len": 6,
+   "pad": 6
+  },
+  "seqs": [
+   "ACTGATCGCGACGAGTTAATTCAAACATGGTAGACTTTTGACAAAGGGCTACTAGCTAGTAGTAGTGGTGGTGGTGTCACACTGAAGACATCGTAGTACGTCCGCATAGAGAGGTCCCTCGCGGTAGCTAGGACGAAAGCAAGCGCGCGAAGCGACTTTATCAGCTGAAATGACGTTGTTCTTCGGTA"
+  ],
+  "template": "ACTGATCGCGACGAGTTAATTCAAACATGGTAGACTTTTGACAAAGGGCTACTAGCTAGTAGTAGTGGTGGTGGTGTCACACTGAAGACATCGTAGTACGTCCGCATAGAGAGGTCCCTCGCGGTAGCTAGGACGAAAGCAAGCGCGCGAAGCGACTTTATCAGCTGAAATGACGTTGTTCTTCGGTA"
+ },
+ {
+  "expected": {
+   "n_reads": 1,
+   "raw_len_counts": [
+    [
+     237,
+     1
+    ]
+   ],
+   "regions": [
+    {
+     "counts": [
+      [
+       32,
+       1
+      ]
+     ],
+     "counts_adj": [
+      [
+       32,
+       1
+      ]
+     ],
+     "counts_ext": [
+      [
+       44,
+       1
+      ]
+     ],
+     "counts_raw": [
+      [
+       32,
+       1
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 142,
+      "idx": 0,
+      "l_start_t": 80,
+      "left_anchor": "GCAAAGTTGGTAGGTCATATTCGG",
+      "left_mode": "anchor",
+      "motifs": "AGx9;TGAx3",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 148,
+      "right_anchor": "TTTGCTTTCAGGAATTAGCGACGT",
+      "right_mode": "anchor",
+      "span": 32,
+      "start": 110,
+      "unit": 2
+     }
+    },
+    {
+     "counts": [
+      [
+       6,
+       1
+      ]
+     ],
+     "counts_adj": [
+      [
+       6,
+       1
+      ]
+     ],
+     "counts_ext": [
+      [
+       18,
+       1
+      ]
+     ],
+     "counts_raw": [
+      [
+       6,
+       1
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 187,
+      "idx": 1,
+      "l_start_t": 151,
+      "left_anchor": "GCTTTCAGGAATTAGCGACGTCTG",
+      "left_mode": "anchor",
+      "motifs": "TGx3",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 193,
+      "right_anchor": "GGAAAAGACCTATGAGAATCATAA",
+      "right_mode": "anchor",
+      "span": 6,
+      "start": 181,
+      "unit": 2
+     }
+    }
+   ],
+   "template_len": 237,
+   "vec_counts": [
+    {
+     "count": 1,
+     "vec": [
+      32,
+      6
+     ]
+    }
+   ]
+  },
+  "hits": [
+   {
+    "end": 128,
+    "motif": "AG",
+    "reps": 9,
+    "start": 110,
+    "unit": 2
+   },
+   {
+    "end": 142,
+    "motif": "TGA",
+    "reps": 3,
+    "start": 133,
+    "unit": 3
+   },
+   {
+    "end": 187,
+    "motif": "TG",
+    "reps": 3,
+    "start": 181,
+    "unit": 2
+   }
+  ],
+  "name": "real_S12__PM02F",
+  "params": {
+   "anchor_len": 24,
+   "merge_gap": 12,
+   "min_anchor": 8,
+   "min_ssr_len": 6,
+   "pad": 6
+  },
+  "seqs": [
+   "CCTCGTTACGGTTACGCTGCTGCGTGCTTTAGCGAGAGCTAAAATACAAGTGTATGGCATGCATGTGTTTGTTTTACAATGCAAAGTTGGTAGGTCATATTCGGGGAAAAAGAGAGAGAGAGAGAGAGATTTCTGATGATGAGTTTATTTTGCTTTCAGGAATTAGCGACGTCTGTCCATATGTGTGTTACCAGGAAAAGACCTATGAGAATCATAAACGAAGTAAGCGGGGTCATC"
+  ],
+  "template": "CCTCGTTACGGTTACGCTGCTGCGTGCTTTAGCGAGAGCTAAAATACAAGTGTATGGCATGCATGTGTTTGTTTTACAATGCAAAGTTGGTAGGTCATATTCGGGGAAAAAGAGAGAGAGAGAGAGAGATTTCTGATGATGAGTTTATTTTGCTTTCAGGAATTAGCGACGTCTGTCCATATGTGTGTTACCAGGAAAAGACCTATGAGAATCATAAACGAAGTAAGCGGGGTCATC"
+ },
+ {
+  "expected": {
+   "n_reads": 1,
+   "raw_len_counts": [
+    [
+     242,
+     1
+    ]
+   ],
+   "regions": [
+    {
+     "counts": [
+      [
+       15,
+       1
+      ]
+     ],
+     "counts_adj": [
+      [
+       15,
+       1
+      ]
+     ],
+     "counts_ext": [
+      [
+       27,
+       1
+      ]
+     ],
+     "counts_raw": [
+      [
+       15,
+       1
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 4,
+     "n_missing": 0,
+     "spec": {
+      "end": 94,
+      "idx": 0,
+      "l_start_t": 49,
+      "left_anchor": "GCTACGAGCCGCCTTTTCCCTCTT",
+      "left_mode": "anchor",
+      "motifs": "CTGx5",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 100,
+      "right_anchor": "TGGCGGCGCCGGCGT",
+      "right_mode": "anchor",
+      "span": 15,
+      "start": 79,
+      "unit": 3
+     }
+    },
+    {
+     "counts": [
+      [
+       30,
+       1
+      ]
+     ],
+     "counts_adj": [
+      [
+       30,
+       1
+      ]
+     ],
+     "counts_ext": [
+      [
+       42,
+       1
+      ]
+     ],
+     "counts_raw": [
+      [
+       30,
+       1
+      ]
+     ],
+     "k_left": 4,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 145,
+      "idx": 1,
+      "l_start_t": 94,
+      "left_anchor": "GCGGCGTGGCGGCGC",
+      "left_mode": "anchor",
+      "motifs": "CTCx10",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 151,
+      "right_anchor": "AGCCGAGCTCCGAGATCTCCCAGC",
+      "right_mode": "anchor",
+      "span": 30,
+      "start": 115,
+      "unit": 3
+     }
+    }
+   ],
+   "template_len": 242,
+   "vec_counts": [
+    {
+     "count": 1,
+     "vec": [
+      15,
+      30
+     ]
+    }
+   ]
+  },
+  "hits": [
+   {
+    "end": 94,
+    "motif": "CTG",
+    "reps": 5,
+    "start": 79,
+    "unit": 3
+   },
+   {
+    "end": 145,
+    "motif": "CTC",
+    "reps": 10,
+    "start": 115,
+    "unit": 3
+   }
+  ],
+  "name": "real_S21__PM32F",
+  "params": {
+   "anchor_len": 24,
+   "merge_gap": 12,
+   "min_anchor": 8,
+   "min_ssr_len": 6,
+   "pad": 6
+  },
+  "seqs": [
+   "AGCAAGCAGTAGGTGGAGGAAGGTAACGCTTCAGGAGATGGATGTGGGTGCTACGAGCCGCCTTTTCCCTCTTCTGCTCCTGCTGCTGCTGCTGGCGGCGTGGCGGCGCCGGCGTCTCCTCCTCCTCCTCCTCCTCCTCCTCCTCTGCCGTAGCCGAGCTCCGAGATCTCCCAGCTCGTCGCTGGGGCTACCTCCTGGTGCACCCGGGTGTATTGCTGGACACAGGCAAAGAGCCCAACAGC"
+  ],
+  "template": "AGCAAGCAGTAGGTGGAGGAAGGTAACGCTTCAGGAGATGGATGTGGGTGCTACGAGCCGCCTTTTCCCTCTTCTGCTCCTGCTGCTGCTGCTGGCGGCGTGGCGGCGCCGGCGTCTCCTCCTCCTCCTCCTCCTCCTCCTCCTCTGCCGTAGCCGAGCTCCGAGATCTCCCAGCTCGTCGCTGGGGCTACCTCCTGGTGCACCCGGGTGTATTGCTGGACACAGGCAAAGAGCCCAACAGC"
+ },
+ {
+  "expected": {
+   "n_reads": 1,
+   "raw_len_counts": [
+    [
+     308,
+     1
+    ]
+   ],
+   "regions": [
+    {
+     "counts": [
+      [
+       6,
+       1
+      ]
+     ],
+     "counts_adj": [
+      [
+       6,
+       1
+      ]
+     ],
+     "counts_ext": [
+      [
+       18,
+       1
+      ]
+     ],
+     "counts_raw": [
+      [
+       6,
+       1
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 160,
+      "idx": 0,
+      "l_start_t": 124,
+      "left_anchor": "GGAGACTGACACTGCATGTACGTT",
+      "left_mode": "anchor",
+      "motifs": "ACx3",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 166,
+      "right_anchor": "GGCAGTGGACCTATAGCTATTAGG",
+      "right_mode": "anchor",
+      "span": 6,
+      "start": 154,
+      "unit": 2
+     }
+    },
+    {
+     "counts": [
+      [
+       44,
+       1
+      ]
+     ],
+     "counts_adj": [
+      [
+       44,
+       1
+      ]
+     ],
+     "counts_ext": [
+      [
+       56,
+       1
+      ]
+     ],
+     "counts_raw": [
+      [
+       44,
+       1
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 247,
+      "idx": 1,
+      "l_start_t": 173,
+      "left_anchor": "GACCTATAGCTATTAGGAAATGTT",
+      "left_mode": "anchor",
+      "motifs": "ATx16;ACx6",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 253,
+      "right_anchor": "GTTGTTAGTTAATTAGCAAGCTAG",
+      "right_mode": "anchor",
+      "span": 44,
+      "start": 203,
+      "unit": 2
+     }
+    }
+   ],
+   "template_len": 308,
+   "vec_counts": [
+    {
+     "count": 1,
+     "vec": [
+      6,
+      44
+     ]
+    }
+   ]
+  },
+  "hits": [
+   {
+    "end": 160,
+    "motif": "AC",
+    "reps": 3,
+    "start": 154,
+    "unit": 2
+   },
+   {
+    "end": 235,
+    "motif": "AT",
+    "reps": 16,
+    "start": 203,
+    "unit": 2
+   },
+   {
+    "end": 247,
+    "motif": "AC",
+    "reps": 6,
+    "start": 235,
+    "unit": 2
+   }
+  ],
+  "name": "real_S02__PM27F",
+  "params": {
+   "anchor_len": 24,
+   "merge_gap": 12,
+   "min_anchor": 8,
+   "min_ssr_len": 6,
+   "pad": 6
+  },
+  "seqs": [
+   "GGTGTTGGAGTCGCTGGGAAAGCCGGCCCAGTCTTCCCTGTAGGAACAACAGAACATAGCTCGGTTAGTACGTCCCAAGTAGCTAGATCTAACACTGTGACTACATGCAGTGCATAAAAGAGCTGGAGACTGACACTGCATGTACGTTACTGTAACACACTGTAAGGGCAGTGGACCTATAGCTATTAGGAAATGTTGTCACCATATATATATATATATATATATATATATATATACACACACACACGCATCAGTTGTTAGTTAATTAGCAAGCTAGGGCATTAATAAGAGCTGGCACTGGCTGAGAA"
+  ],
+  "template": "GGTGTTGGAGTCGCTGGGAAAGCCGGCCCAGTCTTCCCTGTAGGAACAACAGAACATAGCTCGGTTAGTACGTCCCAAGTAGCTAGATCTAACACTGTGACTACATGCAGTGCATAAAAGAGCTGGAGACTGACACTGCATGTACGTTACTGTAACACACTGTAAGGGCAGTGGACCTATAGCTATTAGGAAATGTTGTCACCATATATATATATATATATATATATATATATATACACACACACACGCATCAGTTGTTAGTTAATTAGCAAGCTAGGGCATTAATAAGAGCTGGCACTGGCTGAGAA"
+ },
+ {
+  "expected": {
+   "n_reads": 2,
+   "raw_len_counts": [
+    [
+     188,
+     2
+    ]
+   ],
+   "regions": [
+    {
+     "counts": [
+      [
+       20,
+       2
+      ]
+     ],
+     "counts_adj": [
+      [
+       20,
+       2
+      ]
+     ],
+     "counts_ext": [
+      [
+       32,
+       2
+      ]
+     ],
+     "counts_raw": [
+      [
+       20,
+       2
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 76,
+      "idx": 0,
+      "l_start_t": 26,
+      "left_anchor": "ATGGTAGACTTTTGACAAAGGGCT",
+      "left_mode": "anchor",
+      "motifs": "TAGx3;GTGx4",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 82,
+      "right_anchor": "TGAAGACATCGTAGTACGTCCGCA",
+      "right_mode": "anchor",
+      "span": 20,
+      "start": 56,
+      "unit": 3
+     }
+    },
+    {
+     "counts": [
+      [
+       6,
+       2
+      ]
+     ],
+     "counts_adj": [
+      [
+       6,
+       2
+      ]
+     ],
+     "counts_ext": [
+      [
+       18,
+       2
+      ]
+     ],
+     "counts_raw": [
+      [
+       6,
+       2
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 113,
+      "idx": 1,
+      "l_start_t": 77,
+      "left_anchor": "CACACTGAAGACATCGTAGTACGT",
+      "left_mode": "anchor",
+      "motifs": "AGx3",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 119,
+      "right_anchor": "CGCGGTAGCTAGGACGAAAGCAA",
+      "right_mode": "anchor",
+      "span": 6,
+      "start": 107,
+      "unit": 2
+     }
+    },
+    {
+     "counts": [
+      [
+       6,
+       2
+      ]
+     ],
+     "counts_adj": [
+      [
+       6,
+       2
+      ]
+     ],
+     "counts_ext": [
+      [
+       18,
+       2
+      ]
+     ],
+     "counts_raw": [
+      [
+       6,
+       2
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 148,
+      "idx": 2,
+      "l_start_t": 113,
+      "left_anchor": "GTCCCTCGCGGTAGCTAGGACGA",
+      "left_mode": "anchor",
+      "motifs": "GCx3",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 154,
+      "right_anchor": "ACTTTATCAGCTGAAATGATGTTG",
+      "right_mode": "anchor",
+      "span": 6,
+      "start": 142,
+      "unit": 2
+     }
+    }
+   ],
+   "template_len": 188,
+   "vec_counts": [
+    {
+     "count": 2,
+     "vec": [
+      20,
+      6,
+      6
+     ]
+    }
+   ]
+  },
+  "hits": [
+   {
+    "end": 65,
+    "motif": "TAG",
+    "reps": 3,
+    "start": 56,
+    "unit": 3
+   },
+   {
+    "end": 76,
+    "motif": "GTG",
+    "reps": 4,
+    "start": 64,
+    "unit": 3
+   },
+   {
+    "end": 113,
+    "motif": "AG",
+    "reps": 3,
+    "start": 107,
+    "unit": 2
+   },
+   {
+    "end": 148,
+    "motif": "GC",
+    "reps": 3,
+    "start": 142,
+    "unit": 2
+   }
+  ],
+  "name": "real_S23__PM37F",
+  "params": {
+   "anchor_len": 24,
+   "merge_gap": 12,
+   "min_anchor": 8,
+   "min_ssr_len": 6,
+   "pad": 6
+  },
+  "seqs": [
+   "ACTGATCGCGACGAGTTAATTCAAACATGGTAGACTTTTGACAAAGGGCTACTAGCTAGTAGTAGTGGTGGTGGTGTCACACTGAAGACATCGTAGTACGTCCGCATAGAGAGGTCCCTCGCGGTAGCTAGGACGAAAGCAAGCGCGCGAAGCGACTTTATCAGCTGAAATGATGTTGTTCTTCGGTA",
+   "ACTGATCGCGACGAGTTAATTCAAACATGGTAGACTTTTGACAAAGGGCTACTAGCTAGTAGTAGTGGTGGTGGTGTCACACTGAAGACATCGTAGTACGTCCGCATAGAGAGGTCCCTCGCGGTAGCTAGGACGAAAGCAAGCGCGCGAAGCGACTTTATCAGCTGAAATGATGTTGTTCTTCGGTA"
+  ],
+  "template": "ACTGATCGCGACGAGTTAATTCAAACATGGTAGACTTTTGACAAAGGGCTACTAGCTAGTAGTAGTGGTGGTGGTGTCACACTGAAGACATCGTAGTACGTCCGCATAGAGAGGTCCCTCGCGGTAGCTAGGACGAAAGCAAGCGCGCGAAGCGACTTTATCAGCTGAAATGATGTTGTTCTTCGGTA"
+ },
+ {
+  "expected": {
+   "n_reads": 21,
+   "raw_len_counts": [
+    [
+     273,
+     1
+    ],
+    [
+     275,
+     19
+    ],
+    [
+     276,
+     1
+    ]
+   ],
+   "regions": [
+    {
+     "counts": [
+      [
+       12,
+       20
+      ],
+      [
+       14,
+       1
+      ]
+     ],
+     "counts_adj": [
+      [
+       12,
+       20
+      ],
+      [
+       14,
+       1
+      ]
+     ],
+     "counts_ext": [
+      [
+       24,
+       20
+      ],
+      [
+       26,
+       1
+      ]
+     ],
+     "counts_raw": [
+      [
+       12,
+       20
+      ],
+      [
+       14,
+       1
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 42,
+      "idx": 0,
+      "l_start_t": 0,
+      "left_anchor": "GCGGAAGAGTAGTCGTAGGGCTAG",
+      "left_mode": "anchor",
+      "motifs": "AGCx4",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 48,
+      "right_anchor": "TATTTCTTAAAGAGATTATTAGTT",
+      "right_mode": "anchor",
+      "span": 12,
+      "start": 30,
+      "unit": 3
+     }
+    },
+    {
+     "counts": [
+      [
+       5,
+       1
+      ],
+      [
+       6,
+       20
+      ]
+     ],
+     "counts_adj": [
+      [
+       5,
+       1
+      ],
+      [
+       6,
+       20
+      ]
+     ],
+     "counts_ext": [
+      [
+       17,
+       1
+      ],
+      [
+       18,
+       20
+      ]
+     ],
+     "counts_raw": [
+      [
+       5,
+       1
+      ],
+      [
+       6,
+       20
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 99,
+      "idx": 1,
+      "l_start_t": 63,
+      "left_anchor": "TTATTAGTTTTGGTTGGGTCTCCG",
+      "left_mode": "anchor",
+      "motifs": "GTx3",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 105,
+      "right_anchor": "GTTATTTGAGCTGTATGAGGTTTT",
+      "right_mode": "anchor",
+      "span": 6,
+      "start": 93,
+      "unit": 2
+     }
+    }
+   ],
+   "template_len": 275,
+   "vec_counts": [
+    {
+     "count": 20,
+     "vec": [
+      12,
+      6
+     ]
+    },
+    {
+     "count": 1,
+     "vec": [
+      14,
+      5
+     ]
+    }
+   ]
+  },
+  "hits": [
+   {
+    "end": 42,
+    "motif": "AGC",
+    "reps": 4,
+    "start": 30,
+    "unit": 3
+   },
+   {
+    "end": 99,
+    "motif": "GT",
+    "reps": 3,
+    "start": 93,
+    "unit": 2
+   }
+  ],
+  "name": "real_S07__PM18F",
+  "params": {
+   "anchor_len": 24,
+   "merge_gap": 12,
+   "min_anchor": 8,
+   "min_ssr_len": 6,
+   "pad": 6
+  },
+  "seqs": [
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCAGCGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT",
+   "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT"
+  ],
+  "template": "GCGGAAGAGTAGTCGTAGGGCTAGTGTAGGAGCAGCAGCAGCGGCTTGTATTTCTTAAAGAGATTATTAGTTTTGGTTGGGTCTCCGACTGCAGTGTGTGCTAAAGTTATTTGAGCTGTATGAGGTTTTGTTTGGGTACTCTAGTATTGACCCCAATCTATATGTGTTGAGGTGTAAATTAGTTTAAGTTACACCCTAATCCACCTCAATAGATGTGGGTTGAGTTAAATATTAGAGTACCCAAACTAGGCCTGAAGCGTCTGAAGAACTTGGTT"
+ },
+ {
+  "expected": {
+   "n_reads": 27,
+   "raw_len_counts": [
+    [
+     286,
+     4
+    ],
+    [
+     310,
+     1
+    ],
+    [
+     311,
+     1
+    ],
+    [
+     312,
+     3
+    ],
+    [
+     313,
+     4
+    ],
+    [
+     314,
+     1
+    ],
+    [
+     319,
+     2
+    ],
+    [
+     320,
+     1
+    ],
+    [
+     325,
+     1
+    ],
+    [
+     329,
+     1
+    ],
+    [
+     331,
+     1
+    ],
+    [
+     332,
+     1
+    ],
+    [
+     333,
+     2
+    ],
+    [
+     335,
+     2
+    ],
+    [
+     337,
+     2
+    ]
+   ],
+   "regions": [
+    {
+     "counts": [
+      [
+       5,
+       4
+      ],
+      [
+       14,
+       10
+      ],
+      [
+       22,
+       3
+      ],
+      [
+       24,
+       1
+      ],
+      [
+       41,
+       1
+      ],
+      [
+       43,
+       1
+      ],
+      [
+       44,
+       1
+      ],
+      [
+       45,
+       2
+      ],
+      [
+       47,
+       2
+      ],
+      [
+       49,
+       2
+      ]
+     ],
+     "counts_adj": [
+      [
+       5,
+       4
+      ],
+      [
+       14,
+       10
+      ],
+      [
+       22,
+       3
+      ],
+      [
+       24,
+       1
+      ],
+      [
+       41,
+       1
+      ],
+      [
+       43,
+       1
+      ],
+      [
+       44,
+       1
+      ],
+      [
+       45,
+       2
+      ],
+      [
+       47,
+       2
+      ],
+      [
+       49,
+       2
+      ]
+     ],
+     "counts_ext": [
+      [
+       17,
+       4
+      ],
+      [
+       26,
+       10
+      ],
+      [
+       34,
+       3
+      ],
+      [
+       36,
+       1
+      ],
+      [
+       53,
+       1
+      ],
+      [
+       55,
+       1
+      ],
+      [
+       56,
+       1
+      ],
+      [
+       57,
+       2
+      ],
+      [
+       59,
+       2
+      ],
+      [
+       61,
+       2
+      ]
+     ],
+     "counts_raw": [
+      [
+       5,
+       4
+      ],
+      [
+       14,
+       10
+      ],
+      [
+       22,
+       3
+      ],
+      [
+       24,
+       1
+      ],
+      [
+       41,
+       1
+      ],
+      [
+       43,
+       1
+      ],
+      [
+       44,
+       1
+      ],
+      [
+       45,
+       2
+      ],
+      [
+       47,
+       2
+      ],
+      [
+       49,
+       2
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 48,
+      "idx": 0,
+      "l_start_t": 4,
+      "left_anchor": "CGGGAATCTGAATCTTTGTTCAAA",
+      "left_mode": "anchor",
+      "motifs": "AGx7",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 54,
+      "right_anchor": "GAAATGAGTTCAGACTTGTGTTTT",
+      "right_mode": "anchor",
+      "span": 14,
+      "start": 34,
+      "unit": 2
+     }
+    },
+    {
+     "counts": [
+      [
+       16,
+       4
+      ],
+      [
+       31,
+       11
+      ],
+      [
+       32,
+       3
+      ],
+      [
+       33,
+       3
+      ],
+      [
+       34,
+       4
+      ],
+      [
+       35,
+       2
+      ]
+     ],
+     "counts_adj": [
+      [
+       16,
+       4
+      ],
+      [
+       31,
+       11
+      ],
+      [
+       32,
+       3
+      ],
+      [
+       33,
+       3
+      ],
+      [
+       34,
+       4
+      ],
+      [
+       35,
+       2
+      ]
+     ],
+     "counts_ext": [
+      [
+       28,
+       4
+      ],
+      [
+       43,
+       11
+      ],
+      [
+       44,
+       3
+      ],
+      [
+       45,
+       3
+      ],
+      [
+       46,
+       4
+      ],
+      [
+       47,
+       2
+      ]
+     ],
+     "counts_raw": [
+      [
+       16,
+       4
+      ],
+      [
+       31,
+       11
+      ],
+      [
+       32,
+       3
+      ],
+      [
+       33,
+       3
+      ],
+      [
+       34,
+       4
+      ],
+      [
+       35,
+       2
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 274,
+      "idx": 1,
+      "l_start_t": 210,
+      "left_anchor": "GCAGGCTTTTACTCTATCGTCTGA",
+      "left_mode": "anchor",
+      "motifs": "ACCx3;CAx5;CAx7",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 280,
+      "right_anchor": "AAACAGCAATGAAGTAGGGAAGAT",
+      "right_mode": "anchor",
+      "span": 34,
+      "start": 240,
+      "unit": 2
+     }
+    }
+   ],
+   "template_len": 313,
+   "vec_counts": [
+    {
+     "count": 4,
+     "vec": [
+      5,
+      16
+     ]
+    },
+    {
+     "count": 1,
+     "vec": [
+      14,
+      31
+     ]
+    },
+    {
+     "count": 1,
+     "vec": [
+      14,
+      32
+     ]
+    },
+    {
+     "count": 3,
+     "vec": [
+      14,
+      33
+     ]
+    },
+    {
+     "count": 4,
+     "vec": [
+      14,
+      34
+     ]
+    },
+    {
+     "count": 1,
+     "vec": [
+      14,
+      35
+     ]
+    },
+    {
+     "count": 1,
+     "vec": [
+      22,
+      31
+     ]
+    },
+    {
+     "count": 2,
+     "vec": [
+      22,
+      32
+     ]
+    },
+    {
+     "count": 1,
+     "vec": [
+      24,
+      35
+     ]
+    },
+    {
+     "count": 1,
+     "vec": [
+      41,
+      31
+     ]
+    },
+    {
+     "count": 1,
+     "vec": [
+      43,
+      31
+     ]
+    },
+    {
+     "count": 1,
+     "vec": [
+      44,
+      31
+     ]
+    },
+    {
+     "count": 2,
+     "vec": [
+      45,
+      31
+     ]
+    },
+    {
+     "count": 2,
+     "vec": [
+      47,
+      31
+     ]
+    },
+    {
+     "count": 2,
+     "vec": [
+      49,
+      31
+     ]
+    }
+   ]
+  },
+  "hits": [
+   {
+    "end": 48,
+    "motif": "AG",
+    "reps": 7,
+    "start": 34,
+    "unit": 2
+   },
+   {
+    "end": 249,
+    "motif": "ACC",
+    "reps": 3,
+    "start": 240,
+    "unit": 3
+   },
+   {
+    "end": 258,
+    "motif": "CA",
+    "reps": 5,
+    "start": 248,
+    "unit": 2
+   },
+   {
+    "end": 274,
+    "motif": "CA",
+    "reps": 7,
+    "start": 260,
+    "unit": 2
+   }
+  ],
+  "name": "real_S18__PM40F",
+  "params": {
+   "anchor_len": 24,
+   "merge_gap": 12,
+   "min_anchor": 8,
+   "min_ssr_len": 6,
+   "pad": 6
+  },
+  "seqs": [
+   "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTAGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACACGCACACACACACACAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACATAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACGCCATCGTCTGAAAGTCAACCACCACCACACACACGCATACACAAAAAAAAAAAAAGAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTAGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACACGCACACACACACACAAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTAGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACACGCACACACACACAAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGCTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACGCACACACACACAAAGAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTAGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACACGCACACACACACACAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGCTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACGCACACACACACAAAGAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "TAAGCGGGAATCTGAATCTTTGTTCAAATAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTAAAACCAGTCAAACATAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACAAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAATAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTAAAACCAGTCAAACATAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACAAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTAGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCCACACACACACGCACACACACACAAAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACATAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACGCTATCGTCTGAAAGTCAACCACCACCACACACACGCATACACAAAAAAAAAAAAAAGAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAGAGAGAGAGAGAGAGAGGGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGCTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACGCACACACACACAAAGAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGCGAGAGCGAGAGGAGAGCGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGCTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACGCACACACACACAAAGAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "ATGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACATAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACGCTATCGTCTGAAAGTCAACCACCACCACACACACGCATACACAAAAAAAAAAAAAAGAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGCTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACGCACACACACACAAAGAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGCTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACGCACACACACACAAAGAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGACTGTTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGCTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACGCACACACACACAAAGAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACATAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACGCTATCGTCTGAAAGTCAACCACCACCACACACACGCATACACAAAAAAAAAAAAAAAAAGAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTAGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACACGCACACACACACACAAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAATAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTAAAACCAGTCAAACATAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACAAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTAGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAAGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACACACACACGCACACACACACACAAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTAGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCACACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACACGCACACACACACACAAAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTAGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACACGCACACACACACAAAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGCTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACGCACACACACACAAAGAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGCTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACGCACACACACACAAAGAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTAGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACACGCACACACACACACAAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG",
+   "CAAGCGGGAATCTGAATCTTTGTTCAAATAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTGGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTAAAACCAGTCAAACATAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACAAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG"
+  ],
+  "template": "CAAGCGGGAATCTGAATCTTTGTTCAAAAGAAAAAGAGAGAGAGAGAGACTGCTGAAATGAGTTCAGACTTGTGTTTTAGTGATTACTTAGAAATGAGAACCCCAGCAATTTCGTCGAACATGACGAGGAGGACTAGGATGATCCTGCAAGATTGCTGAAACCAGTCAAACACAGCAAGACCAAGACCCATCAGCGCACGTTATGATACTGCAGGCTTTTACTCTATCGTCTGAAAGTCAACCACCACCACACACACACGCACACACACACACAAAAAAAAAACAGCAATGAAGTAGGGAAGATGGTACGAAG"
+ },
+ {
+  "expected": {
+   "n_reads": 61,
+   "raw_len_counts": [
+    [
+     174,
+     1
+    ],
+    [
+     175,
+     25
+    ],
+    [
+     181,
+     35
+    ]
+   ],
+   "regions": [
+    {
+     "counts": [
+      [
+       12,
+       26
+      ],
+      [
+       18,
+       35
+      ]
+     ],
+     "counts_adj": [
+      [
+       12,
+       26
+      ],
+      [
+       18,
+       35
+      ]
+     ],
+     "counts_ext": [
+      [
+       24,
+       26
+      ],
+      [
+       30,
+       35
+      ]
+     ],
+     "counts_raw": [
+      [
+       12,
+       26
+      ],
+      [
+       18,
+       35
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 105,
+      "idx": 0,
+      "l_start_t": 57,
+      "left_anchor": "AGCCTGCTGTCCCATCTGCTGAGG",
+      "left_mode": "anchor",
+      "motifs": "CTGx6",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 111,
+      "right_anchor": "CGGCGATTGCTGTGAGCCAGCAGG",
+      "right_mode": "anchor",
+      "span": 18,
+      "start": 87,
+      "unit": 3
+     }
+    },
+    {
+     "counts": [
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       60
+      ]
+     ],
+     "counts_adj": [
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       60
+      ]
+     ],
+     "counts_ext": [
+      [
+       14,
+       1
+      ],
+      [
+       15,
+       60
+      ]
+     ],
+     "counts_raw": [
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       60
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 0,
+     "n_missing": 0,
+     "spec": {
+      "end": 180,
+      "idx": 1,
+      "l_start_t": 141,
+      "left_anchor": "CACCTGTGCCTGCTGTAACGGAGA",
+      "left_mode": "anchor",
+      "motifs": "TTGx3",
+      "pad_l": 6,
+      "pad_r": 0,
+      "r_start_t": 180,
+      "right_anchor": "C",
+      "right_mode": "suffix",
+      "span": 9,
+      "start": 171,
+      "unit": 3
+     }
+    }
+   ],
+   "template_len": 181,
+   "vec_counts": [
+    {
+     "count": 1,
+     "vec": [
+      12,
+      8
+     ]
+    },
+    {
+     "count": 25,
+     "vec": [
+      12,
+      9
+     ]
+    },
+    {
+     "count": 35,
+     "vec": [
+      18,
+      9
+     ]
+    }
+   ]
+  },
+  "hits": [
+   {
+    "end": 105,
+    "motif": "CTG",
+    "reps": 6,
+    "start": 87,
+    "unit": 3
+   },
+   {
+    "end": 180,
+    "motif": "TTG",
+    "reps": 3,
+    "start": 171,
+    "unit": 3
+   }
+  ],
+  "name": "real_S02__PM28F",
+  "params": {
+   "anchor_len": 24,
+   "merge_gap": 12,
+   "min_anchor": 8,
+   "min_ssr_len": 6,
+   "pad": 6
+  },
+  "seqs": [
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGTATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCGGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGTCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTTCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTG",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC",
+   "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC"
+  ],
+  "template": "GGCCACGTTATTGCTCATTTGCTGCAGAGTTCCTGAGCTCAACTGGGGGCTCATTGCAGCCTGCTGTCCCATCTGCTGAGGGCTTATCTGCTGCTGCTGCTGCTGCATCATCGGCGATTGCTGTGAGCCAGCAGGTGAGCCCACCTGTGCCTGCTGTAACGGAGATCCCATTTGTTGTTGC"
+ },
+ {
+  "expected": {
+   "n_reads": 80,
+   "raw_len_counts": [
+    [
+     165,
+     1
+    ],
+    [
+     166,
+     3
+    ],
+    [
+     168,
+     27
+    ],
+    [
+     174,
+     4
+    ],
+    [
+     175,
+     1
+    ],
+    [
+     176,
+     44
+    ]
+   ],
+   "regions": [
+    {
+     "counts": [
+      [
+       26,
+       1
+      ],
+      [
+       28,
+       3
+      ],
+      [
+       30,
+       27
+      ],
+      [
+       36,
+       3
+      ],
+      [
+       38,
+       46
+      ]
+     ],
+     "counts_adj": [
+      [
+       26,
+       1
+      ],
+      [
+       28,
+       3
+      ],
+      [
+       30,
+       27
+      ],
+      [
+       36,
+       3
+      ],
+      [
+       38,
+       46
+      ]
+     ],
+     "counts_ext": [
+      [
+       38,
+       1
+      ],
+      [
+       40,
+       3
+      ],
+      [
+       42,
+       27
+      ],
+      [
+       48,
+       3
+      ],
+      [
+       50,
+       46
+      ]
+     ],
+     "counts_raw": [
+      [
+       26,
+       1
+      ],
+      [
+       28,
+       3
+      ],
+      [
+       30,
+       27
+      ],
+      [
+       36,
+       3
+      ],
+      [
+       38,
+       46
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 4,
+     "n_missing": 0,
+     "spec": {
+      "end": 69,
+      "idx": 0,
+      "l_start_t": 1,
+      "left_anchor": "ACTCTCCCTCTAAAATATCAGACA",
+      "left_mode": "anchor",
+      "motifs": "CTx7;TCx3;ACx8",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 75,
+      "right_anchor": "AGACGTGAGATGAGAGG",
+      "right_mode": "anchor",
+      "span": 38,
+      "start": 31,
+      "unit": 2
+     }
+    },
+    {
+     "counts": [
+      [
+       6,
+       1
+      ],
+      [
+       8,
+       78
+      ],
+      [
+       9,
+       1
+      ]
+     ],
+     "counts_adj": [
+      [
+       6,
+       1
+      ],
+      [
+       8,
+       78
+      ],
+      [
+       9,
+       1
+      ]
+     ],
+     "counts_ext": [
+      [
+       18,
+       1
+      ],
+      [
+       20,
+       78
+      ],
+      [
+       21,
+       1
+      ]
+     ],
+     "counts_raw": [
+      [
+       6,
+       1
+      ],
+      [
+       8,
+       78
+      ],
+      [
+       9,
+       1
+      ]
+     ],
+     "k_left": 4,
+     "k_right": 6,
+     "n_missing": 0,
+     "spec": {
+      "end": 100,
+      "idx": 1,
+      "l_start_t": 69,
+      "left_anchor": "ATACCTAGACGTGAGAT",
+      "left_mode": "anchor",
+      "motifs": "TAx4",
+      "pad_l": 6,
+      "pad_r": 6,
+      "r_start_t": 106,
+      "right_anchor": "CATGGAGAGCAAGAGGATTTCACC",
+      "right_mode": "anchor",
+      "span": 8,
+      "start": 92,
+      "unit": 2
+     }
+    },
+    {
+     "counts": [
+      [
+       9,
+       80
+      ]
+     ],
+     "counts_adj": [
+      [
+       9,
+       80
+      ]
+     ],
+     "counts_ext": [
+      [
+       15,
+       80
+      ]
+     ],
+     "counts_raw": [
+      [
+       9,
+       80
+      ]
+     ],
+     "k_left": 6,
+     "k_right": 0,
+     "n_missing": 0,
+     "spec": {
+      "end": 172,
+      "idx": 2,
+      "l_start_t": 133,
+      "left_anchor": "GCAACAAACAGTAGCTGCACAAGA",
+      "left_mode": "anchor",
+      "motifs": "CAGx3",
+      "pad_l": 6,
+      "pad_r": 0,
+      "r_start_t": 172,
+      "right_anchor": "AAGC",
+      "right_mode": "suffix",
+      "span": 9,
+      "start": 163,
+      "unit": 3
+     }
+    }
+   ],
+   "template_len": 176,
+   "vec_counts": [
+    {
+     "count": 1,
+     "vec": [
+      26,
+      9,
+      9
+     ]
+    },
+    {
+     "count": 3,
+     "vec": [
+      28,
+      8,
+      9
+     ]
+    },
+    {
+     "count": 27,
+     "vec": [
+      30,
+      8,
+      9
+     ]
+    },
+    {
+     "count": 3,
+     "vec": [
+      36,
+      8,
+      9
+     ]
+    },
+    {
+     "count": 1,
+     "vec": [
+      38,
+      6,
+      9
+     ]
+    },
+    {
+     "count": 45,
+     "vec": [
+      38,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  "hits": [
+   {
+    "end": 45,
+    "motif": "CT",
+    "reps": 7,
+    "start": 31,
+    "unit": 2
+   },
+   {
+    "end": 52,
+    "motif": "TC",
+    "reps": 3,
+    "start": 46,
+    "unit": 2
+   },
+   {
+    "end": 69,
+    "motif": "AC",
+    "reps": 8,
+    "start": 53,
+    "unit": 2
+   },
+   {
+    "end": 100,
+    "motif": "TA",
+    "reps": 4,
+    "start": 92,
+    "unit": 2
+   },
+   {
+    "end": 172,
+    "motif": "CAG",
+    "reps": 3,
+    "start": 163,
+    "unit": 3
+   }
+  ],
+  "name": "real_S17__PM25F",
+  "params": {
+   "anchor_len": 24,
+   "merge_gap": 12,
+   "min_anchor": 8,
+   "min_ssr_len": 6,
+   "pad": 6
+  },
+  "seqs": [
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGAACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "ACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACATACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGA",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "TCACTCTCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCGCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC",
+   "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTCTCTACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC"
+  ],
+  "template": "CACTCTCCCTCTAAAATATCAGACAACACCACTCTCTCTCTCTCTATCTCTCTACACACACACACACACATACCTAGACGTGAGATGAGAGGTATATATAGGAGGACATGGAGAGCAAGAGGATTTCACCTCTGCAACAAACAGTAGCTGCACAAGAACAAAACAGCAGCAGAAGC"
+ },
+ {
+  "expected": {
+   "n_reads": 0,
+   "raw_len_counts": [],
+   "regions": [],
+   "template_len": 0,
+   "vec_counts": []
+  },
+  "hits": [],
+  "name": "real_missing_fastq",
+  "params": {
+   "anchor_len": 24,
+   "merge_gap": 12,
+   "min_anchor": 8,
+   "min_ssr_len": 6,
+   "pad": 6
+  },
+  "seqs": [],
+  "template": null
+ },
+ {
+  "expected": {
+   "n_reads": 2,
+   "raw_len_counts": [
+    [
+     121,
+     2
+    ]
+   ],
+   "regions": [],
+   "template_len": 0,
+   "vec_counts": []
+  },
+  "hits": [],
+  "name": "synthetic_no_template",
+  "params": {
+   "anchor_len": 24,
+   "merge_gap": 12,
+   "min_anchor": 8,
+   "min_ssr_len": 6,
+   "pad": 6
+  },
+  "seqs": [
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA",
+   "ACGTTGCAAGCTTGCAGTCATGCAGGTACCAGTTAGCACACACACACACACACTTGACCGGTTAACCGGTTGGACCAATGATGATGATGATGGCTTAGCGATCGATCGTACGATCGATCGA"
+  ],
+  "template": null
+ }
+]

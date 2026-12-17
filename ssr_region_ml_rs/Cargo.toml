@@ -1,0 +1,22 @@
+[package]
+name = "ssr_region_ml_rs"
+version = "0.1.0"
+edition = "2021"
+description = "Pure-Rust SSR-region panel-kernel genotyping pipeline"
+license = "MIT"
+
+[workspace]
+
+[dependencies]
+amplicut = "0.5.0"
+anyhow = "1"
+clap = { version = "4.6", features = ["derive"] }
+env_logger = "0.11"
+hp_tr_finder = { version = "0.12.0", default-features = false }
+log = "0.4"
+rayon = "1.12"
+rsedlib = "0.2.0"
+
+[dev-dependencies]
+serde_json = "1.0"
+tempfile = "3"

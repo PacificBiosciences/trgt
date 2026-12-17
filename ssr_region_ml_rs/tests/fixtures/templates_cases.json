@@ -1,0 +1,118 @@
+[
+ {
+  "expected": null,
+  "params": {
+   "frac": 0.15,
+   "min_count": 5
+  },
+  "seqs": []
+ },
+ {
+  "expected": "A",
+  "params": {
+   "frac": 0.15,
+   "min_count": 5
+  },
+  "seqs": [
+   "A",
+   "A",
+   "C"
+  ]
+ },
+ {
+  "expected": "ACGTACGTAA",
+  "params": {
+   "frac": 0.15,
+   "min_count": 5
+  },
+  "seqs": [
+   "ACGTACGT",
+   "ACGTACGT",
+   "ACGTACGT",
+   "ACGTACGT",
+   "ACGTACGT",
+   "ACGTACGT",
+   "ACGTACGT",
+   "ACGTACGT",
+   "ACGTACGT",
+   "ACGTACGT",
+   "ACGTACGTAA",
+   "ACGTACGTAA",
+   "ACGTACGTAA",
+   "ACGTACGTAA",
+   "ACGTACGTAA",
+   "ACGTACGTAA",
+   "ACGTACGTAA",
+   "ACGTACGTAA"
+  ]
+ },
+ {
+  "expected": "AAAA",
+  "params": {
+   "frac": 0.15,
+   "min_count": 5
+  },
+  "seqs": [
+   "AAAA",
+   "AAAA",
+   "CCCCCC"
+  ]
+ },
+ {
+  "expected": "AA",
+  "params": {
+   "frac": 0.15,
+   "min_count": 5
+  },
+  "seqs": [
+   "AA",
+   "AA",
+   "AAAA"
+  ]
+ },
+ {
+  "expected": "GG",
+  "params": {
+   "frac": 0.15,
+   "min_count": 5
+  },
+  "seqs": [
+   "GG",
+   "GG",
+   "CC"
+  ]
+ },
+ {
+  "expected": "ACGTACGTAAAA",
+  "params": {
+   "frac": 0.15,
+   "min_count": 5
+  },
+  "seqs": [
+   "ACGTACGTAAAA",
+   "ACGTACGTAAAA",
+   "ACGTACGTAAAA",
+   "ACGTACGTAAAA",
+   "ACGTACGTAAAA",
+   "ACGTACGT",
+   "ACGTACGT",
+   "ACGTACGT",
+   "ACGTACGT"
+  ]
+ },
+ {
+  "expected": "ACGTACGTAAAA",
+  "params": {
+   "frac": 0.5,
+   "min_count": 1
+  },
+  "seqs": [
+   "ACGTACGTAAAA",
+   "ACGTACGTAAAA",
+   "ACGTACGT",
+   "ACGTACGT",
+   "ACGTACGT",
+   "ACGTACGT"
+  ]
+ }
+]
