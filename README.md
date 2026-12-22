@@ -12,7 +12,7 @@ and visualizes reads overlapping the repeats.
 ## Version information
 
 - Current stable release: **5.1.0**
-- Current pre-release: **6.0.0-rc1** (binary-only; for evaluation, not production)
+- Current pre-release: **6.0.0-rc2** (binary-only; for evaluation, not production)
 
 See the [changelog](CHANGELOG.md) for release details.
 
@@ -27,8 +27,8 @@ changes to the input and output file formats of TRGT.
 
 ## Repeat catalogs
 
-In order to use TRGT, you need to specify which repeats you want it to analyze.
-Here are some repeat catalogs that you can use.
+A [repeat catalog](docs/repeat_files.md) specifies the intervals and motifs
+to genotype. You can create your own BED file or use an existing catalog:
 
 - [STRchive](https://strchive.org/loci/) is a high-quality catalog containing
   definitions of known pathogenic repeats. It is described [here](https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-025-01454-4).

@@ -2,6 +2,14 @@
 
 Any changes to TRGT are noted below:
 
+## [6.0.0-rc2] (prerelease)
+
+This second release candidate is available as a binary only, for evaluation rather than production use.
+
+### Genotyping
+- With `--preset wgs`, TRGT now uses flanking sequence to correct homopolymer and dinucleotide length errors even when the catalog interval contains only the repeat.
+- Fixed an overestimate of the probability of large run-length errors that could lead to false expansion calls.
+
 ## [6.0.0-rc1] (prerelease)
 
 This binary-only pre-release is for evaluation only and is not meant for production use. It is intended to gather feedback from interested users. As with previous releases, we will publish the full source code with the official 6.0.0 release, along with a more comprehensive changelog.

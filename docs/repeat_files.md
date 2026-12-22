@@ -18,9 +18,22 @@ For example, consider this definition of tandem repeat:
 chr4  3074876  3074966  ID=HTT;MOTIFS=CAG,CCG
 ```
 
-It tells us that the repeat region has coordinates chr4:3074876-3074966.
-Its identifier is `HTT`. The region is expected to be composed of tandem
-repeats with motifs `CAG` and `CCG`.
+The `HTT` repeat spans the zero-based, half-open BED interval
+`[3074876, 3074966)` on `chr4`. Its motifs are `CAG` and `CCG`.
+
+## Repeat boundaries
+
+Use the interval you want TRGT to report. Extending the BED interval to
+include flanking sequence changes the allele sequences and lengths you
+are measuring.
+
+For example, in `GTC[AAAAAAAAAA]CGT`, the brackets mark a 10 bp homopolymer.
+With `--preset wgs`, TRGT can use `GTC` and `CGT` in the reference and in a
+spanning read to locate the run. Neither flank counts toward the allele
+length. If the run continues past a boundary, TRGT can use the full run
+length for error correction while reporting only the part inside the interval.
+
+## Choosing motifs
 
 Avoid redundant motif sets when defining repeats. For example, motifs `C`, `ACC`,
 and `ACCAC` are redundant because the sequence `ACCACC` can be decomposed as either

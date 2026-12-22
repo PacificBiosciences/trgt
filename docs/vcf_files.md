@@ -65,7 +65,7 @@ given in TRGT allele order unless otherwise noted):
 |----------------|---------|--------|-------------|---------|
 | GT             | String  | 1      | Haploid or diploid genotype using VCF allele indexes | 1/2 or 1\|2 |
 | AL             | Integer | .      | Allele lengths in base pairs | 84,105 |
-| ALLR           | String  | .      | Observed spanning-read length range per allele in "low-high" format | 80-85,102-114 |
+| ALLR           | String  | .      | Observed spanning-read length range per allele (`low-high`, or `.` if no spanning reads were assigned) | 80-85,102-114 |
 | SD             | Integer | .      | Number of assigned spanning reads per allele | 28,18 |
 | FD             | Integer | .      | Number of assigned flanking reads per allele, combining left and right flanks | 4,7 |
 | MC             | String  | .      | Motif copy counts per allele, matching the order in `MOTIFS` | 17_9,24_9 |
@@ -84,6 +84,27 @@ When an allele is built from flanking reads, shorter spanning reads assigned
 to it contribute to `SD` and `ALLR` without shortening its reported sequence.
 An allele built from one side is a lower bound, not an exact reconstruction
 of the full repeat.
+
+### Missing length ranges
+
+`ALLR` gives the minimum and maximum repeat lengths observed in the spanning
+reads assigned to each allele. It is not a confidence interval. A missing
+range (`.`) does **not** mean the genotype is missing.
+
+For example, these FORMAT and sample columns describe a called heterozygote:
+
+```text
+GT:AL:ALLR:SD:FD    0/1:21,6:.,6-7:0,15:6,0
+```
+
+The 21 bp reference allele has six flanking reads but no spanning reads,
+so its range is `.`. The 6 bp alternate allele has 15 spanning reads with
+observed lengths from 6 to 7 bp.
+
+When parsing a VCF, use `GT` to identify no-calls and `AL` for the reported
+allele lengths. Keep missing ranges in their original [allele order](#allele-order).
+A range of `0-0` means the assigned spanning reads all showed a complete
+contraction, not that the range was missing.
 
 ### Phasing
 

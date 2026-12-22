@@ -5,7 +5,7 @@ dataset included in this repository.
 
 ## Prerequisites
 
-- Download the **6.0.0-rc1** Linux binary from the [TRGT releases page](https://github.com/PacificBiosciences/trgt/releases).
+- Download the **6.0.0-rc2** Linux binary from the [TRGT releases page](https://github.com/PacificBiosciences/trgt/releases).
   Select the pre-release rather than the 5.1.0 stable release.
 - Download the [example dataset](https://github.com/PacificBiosciences/trgt/tree/main/example)
 - Install recent versions of `samtools` and `bcftools`

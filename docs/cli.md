@@ -53,7 +53,7 @@ Advanced:
 Genotyping:
 
 - `--enable-motif-healing` Enable motif-aware consensus healing [off by default].
-- `--disable-run-length-profile` Use standard scoring for WGS instead of learning the sample’s error rates for homopolymer and dinucleotide repeat lengths.
+- `--disable-run-length-profile` Use standard scoring instead of sample-calibrated [run-length scoring](#run-length-scoring) for WGS.
 - `--disable-hp-phasing` Ignore input `HP` and `PS` tags without disabling SNP evidence, which also leaves all output genotypes unphased [off by default]
 - `--disable-local-snps` Disable regional inferred SNP support while retaining applicable HP evidence [off by default; on by default with `--preset targeted`]
 - `--disable-flanking-reads` Exclude left- and right-flanking read evidence from candidate construction and likelihood scoring [off by default; on by default with `--preset targeted`]
@@ -64,7 +64,7 @@ Preset-dependent defaults:
   - `--flank-len`: default becomes `200` (was `250`)
   - `--max-depth`: default becomes `10000` (was `250`)
   - Genotype prior: targeted runs omit the heterozygote penalty and reference allele bonus used in WGS.
-  - Run-length error modeling: WGS learns homopolymer and dinucleotide error rates from the sample when enough data are available. Targeted runs never fit or use these profiles.
+  - Run-length error modeling: targeted runs never fit or use run-length profiles.
   - Advanced (hidden):
     - `--aln-scoring`: default becomes `1,0,1` (was `2,5,1`). Supply exactly three integer penalties: mismatch, gap open, gap extension. Mismatch and extension must be positive; gap open may be zero.
     - `--min-flank-id-frac`: default becomes `0.8` (was `0.7`). This is the required fraction of reference flank bases matched, greater than zero and at most one.
